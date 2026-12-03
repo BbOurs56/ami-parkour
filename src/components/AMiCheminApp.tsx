@@ -350,7 +350,7 @@ export function AMiCheminApp() {
               <div>
                 <div className="flex items-center gap-2">
                   <h1 className="text-lg font-extrabold tracking-tight leading-none">
-                    À mi-chemin
+                    ami-parkour
                   </h1>
                   <span className="px-2 py-0.5 rounded-full bg-white/15 text-[#4bc0ad] text-[10px] font-bold uppercase tracking-wider">
                     Métro Paris

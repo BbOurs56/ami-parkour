@@ -26,7 +26,7 @@ export interface MetroLineTheme {
 }
 
 /**
- * Charte graphique de l'application « À mi-chemin »
+ * Charte graphique de l'application « ami-parkour »
  */
 export const APP_PALETTE = {
   primary: "#4bc0ad", // Turquoise / Vert d'eau (Primaire / Accent / CTA)

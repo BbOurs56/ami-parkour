@@ -1,4 +1,4 @@
-# À mi-chemin — Calculateur de station de rendez-vous (Métro de Paris)
+# ami-parkour — Calculateur de station de rendez-vous (Métro de Paris)
 
 Application web complète permettant de trouver la **meilleure station de métro à Paris** pour réunir de **2 à 8 personnes** en optimisant et équilibrant leurs temps de trajet réels sur les lignes **1 à 14** (ainsi que **3bis** et **7bis**).
 

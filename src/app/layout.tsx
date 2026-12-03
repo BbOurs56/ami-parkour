@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "À mi-chemin — Station de rendez-vous optimale dans le métro parisien",
+  title: "ami-parkour — Station de rendez-vous optimale dans le métro parisien",
   description:
     "Trouvez la meilleure station de métro à Paris pour réunir de 2 à 8 personnes en équilibrant ou minimisant les temps de trajet réels sur les lignes 1 à 14.",
 };
