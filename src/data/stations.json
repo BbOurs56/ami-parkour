@@ -1,0 +1,7046 @@
+[
+  {
+    "id": "abbesses",
+    "name": "Abbesses",
+    "lat": 48.8844,
+    "lon": 2.3386,
+    "lines": [
+      "12"
+    ],
+    "connections": [
+      {
+        "stationId": "lamarck-caulaincourt",
+        "line": "12"
+      },
+      {
+        "stationId": "pigalle",
+        "line": "12"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "aeroport-d-orly",
+    "name": "Aéroport d'Orly",
+    "lat": 48.7282,
+    "lon": 2.3656,
+    "lines": [
+      "14"
+    ],
+    "connections": [
+      {
+        "stationId": "thiais-orly",
+        "line": "14"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "aime-cesaire",
+    "name": "Aimé Césaire",
+    "lat": 48.9079,
+    "lon": 2.3792,
+    "lines": [
+      "12"
+    ],
+    "connections": [
+      {
+        "stationId": "mairie-d-aubervilliers",
+        "line": "12"
+      },
+      {
+        "stationId": "front-populaire",
+        "line": "12"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "alesia",
+    "name": "Alésia",
+    "lat": 48.8282,
+    "lon": 2.3269,
+    "lines": [
+      "4"
+    ],
+    "connections": [
+      {
+        "stationId": "mouton-duvernet",
+        "line": "4"
+      },
+      {
+        "stationId": "porte-d-orleans",
+        "line": "4"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "alexandre-dumas",
+    "name": "Alexandre Dumas",
+    "lat": 48.8562,
+    "lon": 2.3948,
+    "lines": [
+      "2"
+    ],
+    "connections": [
+      {
+        "stationId": "philippe-auguste",
+        "line": "2"
+      },
+      {
+        "stationId": "avron",
+        "line": "2"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "alma-marceau",
+    "name": "Alma – Marceau",
+    "lat": 48.8648,
+    "lon": 2.3011,
+    "lines": [
+      "9"
+    ],
+    "connections": [
+      {
+        "stationId": "iena",
+        "line": "9"
+      },
+      {
+        "stationId": "franklin-d-roosevelt",
+        "line": "9"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "anatole-france",
+    "name": "Anatole France",
+    "lat": 48.8921,
+    "lon": 2.2855,
+    "lines": [
+      "3"
+    ],
+    "connections": [
+      {
+        "stationId": "pont-de-levallois-becon",
+        "line": "3"
+      },
+      {
+        "stationId": "louise-michel",
+        "line": "3"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "anvers",
+    "name": "Anvers",
+    "lat": 48.8829,
+    "lon": 2.3442,
+    "lines": [
+      "2"
+    ],
+    "connections": [
+      {
+        "stationId": "pigalle",
+        "line": "2"
+      },
+      {
+        "stationId": "barbes-rochechouart",
+        "line": "2"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "argentine",
+    "name": "Argentine",
+    "lat": 48.8755,
+    "lon": 2.2895,
+    "lines": [
+      "1"
+    ],
+    "connections": [
+      {
+        "stationId": "porte-maillot",
+        "line": "1"
+      },
+      {
+        "stationId": "charles-de-gaulle-etoile",
+        "line": "1"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "arts-et-metiers",
+    "name": "Arts et Métiers",
+    "lat": 48.8655,
+    "lon": 2.3561,
+    "lines": [
+      "3",
+      "11"
+    ],
+    "connections": [
+      {
+        "stationId": "reaumur-sebastopol",
+        "line": "3"
+      },
+      {
+        "stationId": "temple",
+        "line": "3"
+      },
+      {
+        "stationId": "rambuteau",
+        "line": "11"
+      },
+      {
+        "stationId": "republique",
+        "line": "11"
+      }
+    ],
+    "isHub": true
+  },
+  {
+    "id": "assemblee-nationale",
+    "name": "Assemblée Nationale",
+    "lat": 48.8615,
+    "lon": 2.3208,
+    "lines": [
+      "12"
+    ],
+    "connections": [
+      {
+        "stationId": "concorde",
+        "line": "12"
+      },
+      {
+        "stationId": "solferino",
+        "line": "12"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "aubervilliers-pantin-quatre-chemins",
+    "name": "Aubervilliers – Pantin – Quatre Chemins",
+    "lat": 48.9038,
+    "lon": 2.3924,
+    "lines": [
+      "7"
+    ],
+    "connections": [
+      {
+        "stationId": "fort-d-aubervilliers",
+        "line": "7"
+      },
+      {
+        "stationId": "porte-de-la-villette",
+        "line": "7"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "avenue-emile-zola",
+    "name": "Avenue Émile Zola",
+    "lat": 48.8469,
+    "lon": 2.2943,
+    "lines": [
+      "10"
+    ],
+    "connections": [
+      {
+        "stationId": "charles-michels",
+        "line": "10"
+      },
+      {
+        "stationId": "la-motte-picquet-grenelle",
+        "line": "10"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "avron",
+    "name": "Avron",
+    "lat": 48.8519,
+    "lon": 2.3977,
+    "lines": [
+      "2"
+    ],
+    "connections": [
+      {
+        "stationId": "alexandre-dumas",
+        "line": "2"
+      },
+      {
+        "stationId": "nation",
+        "line": "2"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "bagneux-lucie-aubrac",
+    "name": "Bagneux – Lucie Aubrac",
+    "lat": 48.8035,
+    "lon": 2.3175,
+    "lines": [
+      "4"
+    ],
+    "connections": [
+      {
+        "stationId": "barbara",
+        "line": "4"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "balard",
+    "name": "Balard",
+    "lat": 48.8364,
+    "lon": 2.2782,
+    "lines": [
+      "8"
+    ],
+    "connections": [
+      {
+        "stationId": "lourmel",
+        "line": "8"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "barbara",
+    "name": "Barbara",
+    "lat": 48.8093,
+    "lon": 2.3182,
+    "lines": [
+      "4"
+    ],
+    "connections": [
+      {
+        "stationId": "mairie-de-montrouge",
+        "line": "4"
+      },
+      {
+        "stationId": "bagneux-lucie-aubrac",
+        "line": "4"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "barbes-rochechouart",
+    "name": "Barbès – Rochechouart",
+    "lat": 48.8837,
+    "lon": 2.3496,
+    "lines": [
+      "2",
+      "4"
+    ],
+    "connections": [
+      {
+        "stationId": "anvers",
+        "line": "2"
+      },
+      {
+        "stationId": "la-chapelle",
+        "line": "2"
+      },
+      {
+        "stationId": "chateau-rouge",
+        "line": "4"
+      },
+      {
+        "stationId": "gare-du-nord",
+        "line": "4"
+      }
+    ],
+    "isHub": true
+  },
+  {
+    "id": "basilique-de-saint-denis",
+    "name": "Basilique de Saint-Denis",
+    "lat": 48.9369,
+    "lon": 2.3596,
+    "lines": [
+      "13"
+    ],
+    "connections": [
+      {
+        "stationId": "saint-denis-universite",
+        "line": "13"
+      },
+      {
+        "stationId": "saint-denis-porte-de-paris",
+        "line": "13"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "bastille",
+    "name": "Bastille",
+    "lat": 48.8531,
+    "lon": 2.3691,
+    "lines": [
+      "1",
+      "5",
+      "8"
+    ],
+    "connections": [
+      {
+        "stationId": "saint-paul",
+        "line": "1"
+      },
+      {
+        "stationId": "gare-de-lyon",
+        "line": "1"
+      },
+      {
+        "stationId": "breguet-sabin",
+        "line": "5"
+      },
+      {
+        "stationId": "quai-de-la-rapee",
+        "line": "5"
+      },
+      {
+        "stationId": "chemin-vert",
+        "line": "8"
+      },
+      {
+        "stationId": "ledru-rollin",
+        "line": "8"
+      }
+    ],
+    "isHub": true
+  },
+  {
+    "id": "bel-air",
+    "name": "Bel-Air",
+    "lat": 48.8415,
+    "lon": 2.4008,
+    "lines": [
+      "6"
+    ],
+    "connections": [
+      {
+        "stationId": "daumesnil",
+        "line": "6"
+      },
+      {
+        "stationId": "picpus",
+        "line": "6"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "belleville",
+    "name": "Belleville",
+    "lat": 48.8721,
+    "lon": 2.3769,
+    "lines": [
+      "2",
+      "11"
+    ],
+    "connections": [
+      {
+        "stationId": "colonel-fabien",
+        "line": "2"
+      },
+      {
+        "stationId": "couronnes",
+        "line": "2"
+      },
+      {
+        "stationId": "goncourt",
+        "line": "11"
+      },
+      {
+        "stationId": "pyrenees",
+        "line": "11"
+      }
+    ],
+    "isHub": true
+  },
+  {
+    "id": "berault",
+    "name": "Bérault",
+    "lat": 48.8454,
+    "lon": 2.4285,
+    "lines": [
+      "1"
+    ],
+    "connections": [
+      {
+        "stationId": "saint-mande",
+        "line": "1"
+      },
+      {
+        "stationId": "chateau-de-vincennes",
+        "line": "1"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "bercy",
+    "name": "Bercy",
+    "lat": 48.8403,
+    "lon": 2.3795,
+    "lines": [
+      "6",
+      "14"
+    ],
+    "connections": [
+      {
+        "stationId": "quai-de-la-gare",
+        "line": "6"
+      },
+      {
+        "stationId": "dugommier",
+        "line": "6"
+      },
+      {
+        "stationId": "gare-de-lyon",
+        "line": "14"
+      },
+      {
+        "stationId": "cour-saint-emilion",
+        "line": "14"
+      }
+    ],
+    "isHub": true
+  },
+  {
+    "id": "bibliotheque-francois-mitterrand",
+    "name": "Bibliothèque François Mitterrand",
+    "lat": 48.8298,
+    "lon": 2.3762,
+    "lines": [
+      "14"
+    ],
+    "connections": [
+      {
+        "stationId": "cour-saint-emilion",
+        "line": "14"
+      },
+      {
+        "stationId": "olympiades",
+        "line": "14"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "billancourt",
+    "name": "Billancourt",
+    "lat": 48.8331,
+    "lon": 2.2382,
+    "lines": [
+      "9"
+    ],
+    "connections": [
+      {
+        "stationId": "pont-de-sevres",
+        "line": "9"
+      },
+      {
+        "stationId": "marcel-sembat",
+        "line": "9"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "bir-hakeim",
+    "name": "Bir-Hakeim",
+    "lat": 48.8539,
+    "lon": 2.2893,
+    "lines": [
+      "6"
+    ],
+    "connections": [
+      {
+        "stationId": "passy",
+        "line": "6"
+      },
+      {
+        "stationId": "dupleix",
+        "line": "6"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "blanche",
+    "name": "Blanche",
+    "lat": 48.8836,
+    "lon": 2.3326,
+    "lines": [
+      "2"
+    ],
+    "connections": [
+      {
+        "stationId": "place-de-clichy",
+        "line": "2"
+      },
+      {
+        "stationId": "pigalle",
+        "line": "2"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "bobigny-pablo-picasso",
+    "name": "Bobigny – Pablo Picasso",
+    "lat": 48.9069,
+    "lon": 2.4496,
+    "lines": [
+      "5"
+    ],
+    "connections": [
+      {
+        "stationId": "bobigny-pantin-raymond-queneau",
+        "line": "5"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "bobigny-pantin-raymond-queneau",
+    "name": "Bobigny – Pantin – Raymond Queneau",
+    "lat": 48.8955,
+    "lon": 2.425,
+    "lines": [
+      "5"
+    ],
+    "connections": [
+      {
+        "stationId": "bobigny-pablo-picasso",
+        "line": "5"
+      },
+      {
+        "stationId": "eglise-de-pantin",
+        "line": "5"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "boissiere",
+    "name": "Boissière",
+    "lat": 48.8672,
+    "lon": 2.2903,
+    "lines": [
+      "6"
+    ],
+    "connections": [
+      {
+        "stationId": "kleber",
+        "line": "6"
+      },
+      {
+        "stationId": "trocadero",
+        "line": "6"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "bolivar",
+    "name": "Bolivar",
+    "lat": 48.88025,
+    "lon": 2.37615,
+    "lines": [
+      "7bis"
+    ],
+    "connections": [
+      {
+        "stationId": "jaures",
+        "line": "7bis"
+      },
+      {
+        "stationId": "buttes-chaumont",
+        "line": "7bis"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "bonne-nouvelle",
+    "name": "Bonne Nouvelle",
+    "lat": 48.8705,
+    "lon": 2.3491,
+    "lines": [
+      "8",
+      "9"
+    ],
+    "connections": [
+      {
+        "stationId": "grands-boulevards",
+        "line": "8"
+      },
+      {
+        "stationId": "strasbourg-saint-denis",
+        "line": "8"
+      },
+      {
+        "stationId": "grands-boulevards",
+        "line": "9"
+      },
+      {
+        "stationId": "strasbourg-saint-denis",
+        "line": "9"
+      }
+    ],
+    "isHub": true
+  },
+  {
+    "id": "botzaris",
+    "name": "Botzaris",
+    "lat": 48.8797,
+    "lon": 2.389,
+    "lines": [
+      "7bis"
+    ],
+    "connections": [
+      {
+        "stationId": "buttes-chaumont",
+        "line": "7bis"
+      },
+      {
+        "stationId": "place-des-fetes",
+        "line": "7bis"
+      },
+      {
+        "stationId": "danube",
+        "line": "7bis"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "boucicaut",
+    "name": "Boucicaut",
+    "lat": 48.8411,
+    "lon": 2.2879,
+    "lines": [
+      "8"
+    ],
+    "connections": [
+      {
+        "stationId": "lourmel",
+        "line": "8"
+      },
+      {
+        "stationId": "felix-faure",
+        "line": "8"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "boulogne-jean-jaures",
+    "name": "Boulogne – Jean Jaurès",
+    "lat": 48.8423,
+    "lon": 2.2389,
+    "lines": [
+      "10"
+    ],
+    "connections": [
+      {
+        "stationId": "boulogne-pont-de-saint-cloud",
+        "line": "10"
+      },
+      {
+        "stationId": "porte-d-auteuil",
+        "line": "10"
+      },
+      {
+        "stationId": "michel-ange-molitor",
+        "line": "10"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "boulogne-pont-de-saint-cloud",
+    "name": "Boulogne – Pont de Saint-Cloud",
+    "lat": 48.8407,
+    "lon": 2.2283,
+    "lines": [
+      "10"
+    ],
+    "connections": [
+      {
+        "stationId": "boulogne-jean-jaures",
+        "line": "10"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "bourse",
+    "name": "Bourse",
+    "lat": 48.8687,
+    "lon": 2.3414,
+    "lines": [
+      "3"
+    ],
+    "connections": [
+      {
+        "stationId": "quatre-septembre",
+        "line": "3"
+      },
+      {
+        "stationId": "sentier",
+        "line": "3"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "breguet-sabin",
+    "name": "Bréguet – Sabin",
+    "lat": 48.8565,
+    "lon": 2.3705,
+    "lines": [
+      "5"
+    ],
+    "connections": [
+      {
+        "stationId": "richard-lenoir",
+        "line": "5"
+      },
+      {
+        "stationId": "bastille",
+        "line": "5"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "brochant",
+    "name": "Brochant",
+    "lat": 48.8906,
+    "lon": 2.3198,
+    "lines": [
+      "13"
+    ],
+    "connections": [
+      {
+        "stationId": "porte-de-clichy",
+        "line": "13"
+      },
+      {
+        "stationId": "la-fourche",
+        "line": "13"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "buttes-chaumont",
+    "name": "Buttes Chaumont",
+    "lat": 48.8786,
+    "lon": 2.3818,
+    "lines": [
+      "7bis"
+    ],
+    "connections": [
+      {
+        "stationId": "bolivar",
+        "line": "7bis"
+      },
+      {
+        "stationId": "botzaris",
+        "line": "7bis"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "buzenval",
+    "name": "Buzenval",
+    "lat": 48.8517,
+    "lon": 2.4023,
+    "lines": [
+      "9"
+    ],
+    "connections": [
+      {
+        "stationId": "nation",
+        "line": "9"
+      },
+      {
+        "stationId": "maraichers",
+        "line": "9"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "cadet",
+    "name": "Cadet",
+    "lat": 48.8752,
+    "lon": 2.3442,
+    "lines": [
+      "7"
+    ],
+    "connections": [
+      {
+        "stationId": "poissonniere",
+        "line": "7"
+      },
+      {
+        "stationId": "le-peletier",
+        "line": "7"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "cambronne",
+    "name": "Cambronne",
+    "lat": 48.8475,
+    "lon": 2.3029,
+    "lines": [
+      "6"
+    ],
+    "connections": [
+      {
+        "stationId": "la-motte-picquet-grenelle",
+        "line": "6"
+      },
+      {
+        "stationId": "sevres-lecourbe",
+        "line": "6"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "campo-formio",
+    "name": "Campo-Formio",
+    "lat": 48.8351,
+    "lon": 2.3583,
+    "lines": [
+      "5"
+    ],
+    "connections": [
+      {
+        "stationId": "saint-marcel",
+        "line": "5"
+      },
+      {
+        "stationId": "place-d-italie",
+        "line": "5"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "cardinal-lemoine",
+    "name": "Cardinal Lemoine",
+    "lat": 48.8468,
+    "lon": 2.3519,
+    "lines": [
+      "10"
+    ],
+    "connections": [
+      {
+        "stationId": "maubert-mutualite",
+        "line": "10"
+      },
+      {
+        "stationId": "jussieu",
+        "line": "10"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "carrefour-pleyel",
+    "name": "Carrefour Pleyel",
+    "lat": 48.9199,
+    "lon": 2.3438,
+    "lines": [
+      "13"
+    ],
+    "connections": [
+      {
+        "stationId": "saint-denis-porte-de-paris",
+        "line": "13"
+      },
+      {
+        "stationId": "mairie-de-saint-ouen",
+        "line": "13"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "censier-daubenton",
+    "name": "Censier – Daubenton",
+    "lat": 48.8404,
+    "lon": 2.3529,
+    "lines": [
+      "7"
+    ],
+    "connections": [
+      {
+        "stationId": "place-monge",
+        "line": "7"
+      },
+      {
+        "stationId": "les-gobelins",
+        "line": "7"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "champs-elysees-clemenceau",
+    "name": "Champs-Élysées – Clemenceau",
+    "lat": 48.8675,
+    "lon": 2.3138,
+    "lines": [
+      "1",
+      "13"
+    ],
+    "connections": [
+      {
+        "stationId": "franklin-d-roosevelt",
+        "line": "1"
+      },
+      {
+        "stationId": "concorde",
+        "line": "1"
+      },
+      {
+        "stationId": "miromesnil",
+        "line": "13"
+      },
+      {
+        "stationId": "invalides",
+        "line": "13"
+      }
+    ],
+    "isHub": true
+  },
+  {
+    "id": "chardon-lagache",
+    "name": "Chardon-Lagache",
+    "lat": 48.8453,
+    "lon": 2.2672,
+    "lines": [
+      "10"
+    ],
+    "connections": [
+      {
+        "stationId": "michel-ange-molitor",
+        "line": "10"
+      },
+      {
+        "stationId": "mirabeau",
+        "line": "10"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "charenton-ecoles",
+    "name": "Charenton – Écoles",
+    "lat": 48.8215,
+    "lon": 2.4139,
+    "lines": [
+      "8"
+    ],
+    "connections": [
+      {
+        "stationId": "liberte",
+        "line": "8"
+      },
+      {
+        "stationId": "ecole-veterinaire-de-maisons-alfort",
+        "line": "8"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "charles-de-gaulle-etoile",
+    "name": "Charles de Gaulle – Étoile",
+    "lat": 48.8738,
+    "lon": 2.295,
+    "lines": [
+      "1",
+      "2",
+      "6"
+    ],
+    "connections": [
+      {
+        "stationId": "argentine",
+        "line": "1"
+      },
+      {
+        "stationId": "george-v",
+        "line": "1"
+      },
+      {
+        "stationId": "victor-hugo",
+        "line": "2"
+      },
+      {
+        "stationId": "ternes",
+        "line": "2"
+      },
+      {
+        "stationId": "kleber",
+        "line": "6"
+      }
+    ],
+    "isHub": true
+  },
+  {
+    "id": "charles-michels",
+    "name": "Charles Michels",
+    "lat": 48.8466,
+    "lon": 2.2862,
+    "lines": [
+      "10"
+    ],
+    "connections": [
+      {
+        "stationId": "javel-andre-citroen",
+        "line": "10"
+      },
+      {
+        "stationId": "avenue-emile-zola",
+        "line": "10"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "charonne",
+    "name": "Charonne",
+    "lat": 48.8551,
+    "lon": 2.3849,
+    "lines": [
+      "9"
+    ],
+    "connections": [
+      {
+        "stationId": "voltaire",
+        "line": "9"
+      },
+      {
+        "stationId": "rue-des-boulets",
+        "line": "9"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "chateau-d-eau",
+    "name": "Château d'Eau",
+    "lat": 48.8724,
+    "lon": 2.356,
+    "lines": [
+      "4"
+    ],
+    "connections": [
+      {
+        "stationId": "gare-de-l-est",
+        "line": "4"
+      },
+      {
+        "stationId": "strasbourg-saint-denis",
+        "line": "4"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "chateau-de-vincennes",
+    "name": "Château de Vincennes",
+    "lat": 48.8444,
+    "lon": 2.4404,
+    "lines": [
+      "1"
+    ],
+    "connections": [
+      {
+        "stationId": "berault",
+        "line": "1"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "chateau-rouge",
+    "name": "Château Rouge",
+    "lat": 48.8872,
+    "lon": 2.3495,
+    "lines": [
+      "4"
+    ],
+    "connections": [
+      {
+        "stationId": "marcadet-poissonniers",
+        "line": "4"
+      },
+      {
+        "stationId": "barbes-rochechouart",
+        "line": "4"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "chateau-landon",
+    "name": "Château-Landon",
+    "lat": 48.8786,
+    "lon": 2.3622,
+    "lines": [
+      "7"
+    ],
+    "connections": [
+      {
+        "stationId": "louis-blanc",
+        "line": "7"
+      },
+      {
+        "stationId": "gare-de-l-est",
+        "line": "7"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "chatelet",
+    "name": "Châtelet",
+    "lat": 48.8584,
+    "lon": 2.3474,
+    "lines": [
+      "1",
+      "4",
+      "7",
+      "11",
+      "14"
+    ],
+    "connections": [
+      {
+        "stationId": "louvre-rivoli",
+        "line": "1"
+      },
+      {
+        "stationId": "hotel-de-ville",
+        "line": "1"
+      },
+      {
+        "stationId": "les-halles",
+        "line": "4"
+      },
+      {
+        "stationId": "cite",
+        "line": "4"
+      },
+      {
+        "stationId": "pont-neuf",
+        "line": "7"
+      },
+      {
+        "stationId": "pont-marie",
+        "line": "7"
+      },
+      {
+        "stationId": "hotel-de-ville",
+        "line": "11"
+      },
+      {
+        "stationId": "pyramides",
+        "line": "14"
+      },
+      {
+        "stationId": "gare-de-lyon",
+        "line": "14"
+      }
+    ],
+    "isHub": true
+  },
+  {
+    "id": "chatillon-montrouge",
+    "name": "Châtillon – Montrouge",
+    "lat": 48.8106,
+    "lon": 2.3019,
+    "lines": [
+      "13"
+    ],
+    "connections": [
+      {
+        "stationId": "malakoff-rue-etienne-dolet",
+        "line": "13"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "chaussee-d-antin-la-fayette",
+    "name": "Chaussée d'Antin – La Fayette",
+    "lat": 48.8729,
+    "lon": 2.3335,
+    "lines": [
+      "7",
+      "9"
+    ],
+    "connections": [
+      {
+        "stationId": "le-peletier",
+        "line": "7"
+      },
+      {
+        "stationId": "opera",
+        "line": "7"
+      },
+      {
+        "stationId": "havre-caumartin",
+        "line": "9"
+      },
+      {
+        "stationId": "richelieu-drouot",
+        "line": "9"
+      }
+    ],
+    "isHub": true
+  },
+  {
+    "id": "chemin-vert",
+    "name": "Chemin Vert",
+    "lat": 48.8572,
+    "lon": 2.3682,
+    "lines": [
+      "8"
+    ],
+    "connections": [
+      {
+        "stationId": "saint-sebastien-froissart",
+        "line": "8"
+      },
+      {
+        "stationId": "bastille",
+        "line": "8"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "chevaleret",
+    "name": "Chevaleret",
+    "lat": 48.8349,
+    "lon": 2.3679,
+    "lines": [
+      "6"
+    ],
+    "connections": [
+      {
+        "stationId": "nationale",
+        "line": "6"
+      },
+      {
+        "stationId": "quai-de-la-gare",
+        "line": "6"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "chevilly-larue",
+    "name": "Chevilly-Larue",
+    "lat": 48.7611,
+    "lon": 2.3532,
+    "lines": [
+      "14"
+    ],
+    "connections": [
+      {
+        "stationId": "l-hay-les-roses",
+        "line": "14"
+      },
+      {
+        "stationId": "thiais-orly",
+        "line": "14"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "cite",
+    "name": "Cité",
+    "lat": 48.8552,
+    "lon": 2.3472,
+    "lines": [
+      "4"
+    ],
+    "connections": [
+      {
+        "stationId": "chatelet",
+        "line": "4"
+      },
+      {
+        "stationId": "saint-michel",
+        "line": "4"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "cluny-la-sorbonne",
+    "name": "Cluny – La Sorbonne",
+    "lat": 48.8511,
+    "lon": 2.3448,
+    "lines": [
+      "10"
+    ],
+    "connections": [
+      {
+        "stationId": "odeon",
+        "line": "10"
+      },
+      {
+        "stationId": "maubert-mutualite",
+        "line": "10"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "colonel-fabien",
+    "name": "Colonel Fabien",
+    "lat": 48.8775,
+    "lon": 2.3709,
+    "lines": [
+      "2"
+    ],
+    "connections": [
+      {
+        "stationId": "jaures",
+        "line": "2"
+      },
+      {
+        "stationId": "belleville",
+        "line": "2"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "commerce",
+    "name": "Commerce",
+    "lat": 48.8446,
+    "lon": 2.2938,
+    "lines": [
+      "8"
+    ],
+    "connections": [
+      {
+        "stationId": "felix-faure",
+        "line": "8"
+      },
+      {
+        "stationId": "la-motte-picquet-grenelle",
+        "line": "8"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "concorde",
+    "name": "Concorde",
+    "lat": 48.8656,
+    "lon": 2.3212,
+    "lines": [
+      "1",
+      "8",
+      "12"
+    ],
+    "connections": [
+      {
+        "stationId": "champs-elysees-clemenceau",
+        "line": "1"
+      },
+      {
+        "stationId": "tuileries",
+        "line": "1"
+      },
+      {
+        "stationId": "invalides",
+        "line": "8"
+      },
+      {
+        "stationId": "madeleine",
+        "line": "8"
+      },
+      {
+        "stationId": "madeleine",
+        "line": "12"
+      },
+      {
+        "stationId": "assemblee-nationale",
+        "line": "12"
+      }
+    ],
+    "isHub": true
+  },
+  {
+    "id": "convention",
+    "name": "Convention",
+    "lat": 48.8371,
+    "lon": 2.2962,
+    "lines": [
+      "12"
+    ],
+    "connections": [
+      {
+        "stationId": "vaugirard",
+        "line": "12"
+      },
+      {
+        "stationId": "porte-de-versailles",
+        "line": "12"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "corentin-cariou",
+    "name": "Corentin Cariou",
+    "lat": 48.8946,
+    "lon": 2.3824,
+    "lines": [
+      "7"
+    ],
+    "connections": [
+      {
+        "stationId": "porte-de-la-villette",
+        "line": "7"
+      },
+      {
+        "stationId": "crimee",
+        "line": "7"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "corentin-celton",
+    "name": "Corentin Celton",
+    "lat": 48.8266,
+    "lon": 2.279,
+    "lines": [
+      "12"
+    ],
+    "connections": [
+      {
+        "stationId": "porte-de-versailles",
+        "line": "12"
+      },
+      {
+        "stationId": "mairie-d-issy",
+        "line": "12"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "corvisart",
+    "name": "Corvisart",
+    "lat": 48.8297,
+    "lon": 2.3506,
+    "lines": [
+      "6"
+    ],
+    "connections": [
+      {
+        "stationId": "glaciere",
+        "line": "6"
+      },
+      {
+        "stationId": "place-d-italie",
+        "line": "6"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "coteaux-beauclair",
+    "name": "Coteaux Beauclair",
+    "lat": 48.8811,
+    "lon": 2.4765,
+    "lines": [
+      "11"
+    ],
+    "connections": [
+      {
+        "stationId": "la-dhuys",
+        "line": "11"
+      },
+      {
+        "stationId": "rosny-bois-perrier",
+        "line": "11"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "cour-saint-emilion",
+    "name": "Cour Saint-Émilion",
+    "lat": 48.8333,
+    "lon": 2.3869,
+    "lines": [
+      "14"
+    ],
+    "connections": [
+      {
+        "stationId": "bercy",
+        "line": "14"
+      },
+      {
+        "stationId": "bibliotheque-francois-mitterrand",
+        "line": "14"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "courcelles",
+    "name": "Courcelles",
+    "lat": 48.8794,
+    "lon": 2.3043,
+    "lines": [
+      "2"
+    ],
+    "connections": [
+      {
+        "stationId": "ternes",
+        "line": "2"
+      },
+      {
+        "stationId": "monceau",
+        "line": "2"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "couronnes",
+    "name": "Couronnes",
+    "lat": 48.8691,
+    "lon": 2.3803,
+    "lines": [
+      "2"
+    ],
+    "connections": [
+      {
+        "stationId": "belleville",
+        "line": "2"
+      },
+      {
+        "stationId": "menilmontant",
+        "line": "2"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "creteil-l-echat",
+    "name": "Créteil – L'Échat",
+    "lat": 48.7963,
+    "lon": 2.4496,
+    "lines": [
+      "8"
+    ],
+    "connections": [
+      {
+        "stationId": "maisons-alfort-les-juilliottes",
+        "line": "8"
+      },
+      {
+        "stationId": "creteil-universite",
+        "line": "8"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "creteil-prefecture",
+    "name": "Créteil – Préfecture",
+    "lat": 48.7798,
+    "lon": 2.4591,
+    "lines": [
+      "8"
+    ],
+    "connections": [
+      {
+        "stationId": "creteil-universite",
+        "line": "8"
+      },
+      {
+        "stationId": "pointe-du-lac",
+        "line": "8"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "creteil-universite",
+    "name": "Créteil – Université",
+    "lat": 48.7899,
+    "lon": 2.4508,
+    "lines": [
+      "8"
+    ],
+    "connections": [
+      {
+        "stationId": "creteil-l-echat",
+        "line": "8"
+      },
+      {
+        "stationId": "creteil-prefecture",
+        "line": "8"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "crimee",
+    "name": "Crimée",
+    "lat": 48.8913,
+    "lon": 2.3774,
+    "lines": [
+      "7"
+    ],
+    "connections": [
+      {
+        "stationId": "corentin-cariou",
+        "line": "7"
+      },
+      {
+        "stationId": "riquet",
+        "line": "7"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "croix-de-chavaux",
+    "name": "Croix de Chavaux",
+    "lat": 48.858,
+    "lon": 2.4357,
+    "lines": [
+      "9"
+    ],
+    "connections": [
+      {
+        "stationId": "robespierre",
+        "line": "9"
+      },
+      {
+        "stationId": "mairie-de-montreuil",
+        "line": "9"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "danube",
+    "name": "Danube",
+    "lat": 48.87995,
+    "lon": 2.394,
+    "lines": [
+      "7bis"
+    ],
+    "connections": [
+      {
+        "stationId": "pre-saint-gervais",
+        "line": "7bis"
+      },
+      {
+        "stationId": "botzaris",
+        "line": "7bis"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "daumesnil",
+    "name": "Daumesnil",
+    "lat": 48.8396,
+    "lon": 2.3958,
+    "lines": [
+      "6",
+      "8"
+    ],
+    "connections": [
+      {
+        "stationId": "dugommier",
+        "line": "6"
+      },
+      {
+        "stationId": "bel-air",
+        "line": "6"
+      },
+      {
+        "stationId": "montgallet",
+        "line": "8"
+      },
+      {
+        "stationId": "michel-bizot",
+        "line": "8"
+      }
+    ],
+    "isHub": true
+  },
+  {
+    "id": "denfert-rochereau",
+    "name": "Denfert-Rochereau",
+    "lat": 48.8338,
+    "lon": 2.3325,
+    "lines": [
+      "4",
+      "6"
+    ],
+    "connections": [
+      {
+        "stationId": "raspail",
+        "line": "4"
+      },
+      {
+        "stationId": "mouton-duvernet",
+        "line": "4"
+      },
+      {
+        "stationId": "raspail",
+        "line": "6"
+      },
+      {
+        "stationId": "saint-jacques",
+        "line": "6"
+      }
+    ],
+    "isHub": true
+  },
+  {
+    "id": "dugommier",
+    "name": "Dugommier",
+    "lat": 48.8391,
+    "lon": 2.3899,
+    "lines": [
+      "6"
+    ],
+    "connections": [
+      {
+        "stationId": "bercy",
+        "line": "6"
+      },
+      {
+        "stationId": "daumesnil",
+        "line": "6"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "dupleix",
+    "name": "Dupleix",
+    "lat": 48.8504,
+    "lon": 2.2936,
+    "lines": [
+      "6"
+    ],
+    "connections": [
+      {
+        "stationId": "bir-hakeim",
+        "line": "6"
+      },
+      {
+        "stationId": "la-motte-picquet-grenelle",
+        "line": "6"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "duroc",
+    "name": "Duroc",
+    "lat": 48.8471,
+    "lon": 2.3164,
+    "lines": [
+      "10",
+      "13"
+    ],
+    "connections": [
+      {
+        "stationId": "segur",
+        "line": "10"
+      },
+      {
+        "stationId": "vaneau",
+        "line": "10"
+      },
+      {
+        "stationId": "saint-francois-xavier",
+        "line": "13"
+      },
+      {
+        "stationId": "montparnasse-bienvenue",
+        "line": "13"
+      }
+    ],
+    "isHub": true
+  },
+  {
+    "id": "ecole-militaire",
+    "name": "École Militaire",
+    "lat": 48.855,
+    "lon": 2.3068,
+    "lines": [
+      "8"
+    ],
+    "connections": [
+      {
+        "stationId": "la-motte-picquet-grenelle",
+        "line": "8"
+      },
+      {
+        "stationId": "la-tour-maubourg",
+        "line": "8"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "ecole-veterinaire-de-maisons-alfort",
+    "name": "École Vétérinaire de Maisons-Alfort",
+    "lat": 48.8147,
+    "lon": 2.4209,
+    "lines": [
+      "8"
+    ],
+    "connections": [
+      {
+        "stationId": "charenton-ecoles",
+        "line": "8"
+      },
+      {
+        "stationId": "maisons-alfort-stade",
+        "line": "8"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "edgar-quinet",
+    "name": "Edgar Quinet",
+    "lat": 48.8411,
+    "lon": 2.3251,
+    "lines": [
+      "6"
+    ],
+    "connections": [
+      {
+        "stationId": "montparnasse-bienvenue",
+        "line": "6"
+      },
+      {
+        "stationId": "raspail",
+        "line": "6"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "eglise-d-auteuil",
+    "name": "Église d'Auteuil",
+    "lat": 48.8469,
+    "lon": 2.2689,
+    "lines": [
+      "10"
+    ],
+    "connections": [
+      {
+        "stationId": "michel-ange-auteuil",
+        "line": "10"
+      },
+      {
+        "stationId": "javel-andre-citroen",
+        "line": "10"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "eglise-de-pantin",
+    "name": "Église de Pantin",
+    "lat": 48.8931,
+    "lon": 2.4128,
+    "lines": [
+      "5"
+    ],
+    "connections": [
+      {
+        "stationId": "bobigny-pantin-raymond-queneau",
+        "line": "5"
+      },
+      {
+        "stationId": "hoche",
+        "line": "5"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "esplanade-de-la-defense",
+    "name": "Esplanade de La Défense",
+    "lat": 48.8883,
+    "lon": 2.2501,
+    "lines": [
+      "1"
+    ],
+    "connections": [
+      {
+        "stationId": "la-defense",
+        "line": "1"
+      },
+      {
+        "stationId": "pont-de-neuilly",
+        "line": "1"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "etienne-marcel",
+    "name": "Étienne Marcel",
+    "lat": 48.8637,
+    "lon": 2.3489,
+    "lines": [
+      "4"
+    ],
+    "connections": [
+      {
+        "stationId": "reaumur-sebastopol",
+        "line": "4"
+      },
+      {
+        "stationId": "les-halles",
+        "line": "4"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "europe",
+    "name": "Europe",
+    "lat": 48.8789,
+    "lon": 2.3226,
+    "lines": [
+      "3"
+    ],
+    "connections": [
+      {
+        "stationId": "villiers",
+        "line": "3"
+      },
+      {
+        "stationId": "saint-lazare",
+        "line": "3"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "exelmans",
+    "name": "Exelmans",
+    "lat": 48.8427,
+    "lon": 2.2603,
+    "lines": [
+      "9"
+    ],
+    "connections": [
+      {
+        "stationId": "porte-de-saint-cloud",
+        "line": "9"
+      },
+      {
+        "stationId": "michel-ange-molitor",
+        "line": "9"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "faidherbe-chaligny",
+    "name": "Faidherbe – Chaligny",
+    "lat": 48.8501,
+    "lon": 2.3827,
+    "lines": [
+      "8"
+    ],
+    "connections": [
+      {
+        "stationId": "ledru-rollin",
+        "line": "8"
+      },
+      {
+        "stationId": "reuilly-diderot",
+        "line": "8"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "falguiere",
+    "name": "Falguière",
+    "lat": 48.8442,
+    "lon": 2.3177,
+    "lines": [
+      "12"
+    ],
+    "connections": [
+      {
+        "stationId": "montparnasse-bienvenue",
+        "line": "12"
+      },
+      {
+        "stationId": "pasteur",
+        "line": "12"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "felix-faure",
+    "name": "Félix Faure",
+    "lat": 48.8428,
+    "lon": 2.2919,
+    "lines": [
+      "8"
+    ],
+    "connections": [
+      {
+        "stationId": "boucicaut",
+        "line": "8"
+      },
+      {
+        "stationId": "commerce",
+        "line": "8"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "filles-du-calvaire",
+    "name": "Filles du Calvaire",
+    "lat": 48.8631,
+    "lon": 2.3666,
+    "lines": [
+      "8"
+    ],
+    "connections": [
+      {
+        "stationId": "republique",
+        "line": "8"
+      },
+      {
+        "stationId": "saint-sebastien-froissart",
+        "line": "8"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "fort-d-aubervilliers",
+    "name": "Fort d'Aubervilliers",
+    "lat": 48.9142,
+    "lon": 2.4036,
+    "lines": [
+      "7"
+    ],
+    "connections": [
+      {
+        "stationId": "la-courneuve-8-mai-1945",
+        "line": "7"
+      },
+      {
+        "stationId": "aubervilliers-pantin-quatre-chemins",
+        "line": "7"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "franklin-d-roosevelt",
+    "name": "Franklin D. Roosevelt",
+    "lat": 48.8689,
+    "lon": 2.3091,
+    "lines": [
+      "1",
+      "9"
+    ],
+    "connections": [
+      {
+        "stationId": "george-v",
+        "line": "1"
+      },
+      {
+        "stationId": "champs-elysees-clemenceau",
+        "line": "1"
+      },
+      {
+        "stationId": "alma-marceau",
+        "line": "9"
+      },
+      {
+        "stationId": "saint-philippe-du-roule",
+        "line": "9"
+      }
+    ],
+    "isHub": true
+  },
+  {
+    "id": "front-populaire",
+    "name": "Front Populaire",
+    "lat": 48.9068,
+    "lon": 2.3659,
+    "lines": [
+      "12"
+    ],
+    "connections": [
+      {
+        "stationId": "aime-cesaire",
+        "line": "12"
+      },
+      {
+        "stationId": "porte-de-la-chapelle",
+        "line": "12"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "gabriel-peri",
+    "name": "Gabriel Péri",
+    "lat": 48.9166,
+    "lon": 2.2943,
+    "lines": [
+      "13"
+    ],
+    "connections": [
+      {
+        "stationId": "les-agnettes",
+        "line": "13"
+      },
+      {
+        "stationId": "mairie-de-clichy",
+        "line": "13"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "gaite",
+    "name": "Gaîté",
+    "lat": 48.8386,
+    "lon": 2.3224,
+    "lines": [
+      "13"
+    ],
+    "connections": [
+      {
+        "stationId": "montparnasse-bienvenue",
+        "line": "13"
+      },
+      {
+        "stationId": "pernety",
+        "line": "13"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "gallieni",
+    "name": "Gallieni",
+    "lat": 48.8652,
+    "lon": 2.4162,
+    "lines": [
+      "3"
+    ],
+    "connections": [
+      {
+        "stationId": "porte-de-bagnolet",
+        "line": "3"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "gambetta",
+    "name": "Gambetta",
+    "lat": 48.8649,
+    "lon": 2.3985,
+    "lines": [
+      "3",
+      "3bis"
+    ],
+    "connections": [
+      {
+        "stationId": "pere-lachaise",
+        "line": "3"
+      },
+      {
+        "stationId": "porte-de-bagnolet",
+        "line": "3"
+      },
+      {
+        "stationId": "pelleport",
+        "line": "3bis"
+      }
+    ],
+    "isHub": true
+  },
+  {
+    "id": "gare-d-austerlitz",
+    "name": "Gare d'Austerlitz",
+    "lat": 48.8422,
+    "lon": 2.3646,
+    "lines": [
+      "5",
+      "10"
+    ],
+    "connections": [
+      {
+        "stationId": "quai-de-la-rapee",
+        "line": "5"
+      },
+      {
+        "stationId": "saint-marcel",
+        "line": "5"
+      },
+      {
+        "stationId": "jussieu",
+        "line": "10"
+      }
+    ],
+    "isHub": true
+  },
+  {
+    "id": "gare-de-l-est",
+    "name": "Gare de l'Est",
+    "lat": 48.8768,
+    "lon": 2.3584,
+    "lines": [
+      "4",
+      "5",
+      "7"
+    ],
+    "connections": [
+      {
+        "stationId": "gare-du-nord",
+        "line": "4"
+      },
+      {
+        "stationId": "chateau-d-eau",
+        "line": "4"
+      },
+      {
+        "stationId": "gare-du-nord",
+        "line": "5"
+      },
+      {
+        "stationId": "jacques-bonsergent",
+        "line": "5"
+      },
+      {
+        "stationId": "chateau-landon",
+        "line": "7"
+      },
+      {
+        "stationId": "poissonniere",
+        "line": "7"
+      }
+    ],
+    "isHub": true
+  },
+  {
+    "id": "gare-de-lyon",
+    "name": "Gare de Lyon",
+    "lat": 48.8448,
+    "lon": 2.3735,
+    "lines": [
+      "1",
+      "14"
+    ],
+    "connections": [
+      {
+        "stationId": "bastille",
+        "line": "1"
+      },
+      {
+        "stationId": "reuilly-diderot",
+        "line": "1"
+      },
+      {
+        "stationId": "chatelet",
+        "line": "14"
+      },
+      {
+        "stationId": "bercy",
+        "line": "14"
+      }
+    ],
+    "isHub": true
+  },
+  {
+    "id": "gare-du-nord",
+    "name": "Gare du Nord",
+    "lat": 48.8805,
+    "lon": 2.3553,
+    "lines": [
+      "4",
+      "5"
+    ],
+    "connections": [
+      {
+        "stationId": "barbes-rochechouart",
+        "line": "4"
+      },
+      {
+        "stationId": "gare-de-l-est",
+        "line": "4"
+      },
+      {
+        "stationId": "stalingrad",
+        "line": "5"
+      },
+      {
+        "stationId": "gare-de-l-est",
+        "line": "5"
+      }
+    ],
+    "isHub": true
+  },
+  {
+    "id": "garibaldi",
+    "name": "Garibaldi",
+    "lat": 48.9061,
+    "lon": 2.3292,
+    "lines": [
+      "13"
+    ],
+    "connections": [
+      {
+        "stationId": "mairie-de-saint-ouen",
+        "line": "13"
+      },
+      {
+        "stationId": "porte-de-saint-ouen",
+        "line": "13"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "george-v",
+    "name": "George V",
+    "lat": 48.8721,
+    "lon": 2.3007,
+    "lines": [
+      "1"
+    ],
+    "connections": [
+      {
+        "stationId": "charles-de-gaulle-etoile",
+        "line": "1"
+      },
+      {
+        "stationId": "franklin-d-roosevelt",
+        "line": "1"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "glaciere",
+    "name": "Glacière",
+    "lat": 48.8311,
+    "lon": 2.3435,
+    "lines": [
+      "6"
+    ],
+    "connections": [
+      {
+        "stationId": "saint-jacques",
+        "line": "6"
+      },
+      {
+        "stationId": "corvisart",
+        "line": "6"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "goncourt",
+    "name": "Goncourt",
+    "lat": 48.8699,
+    "lon": 2.3709,
+    "lines": [
+      "11"
+    ],
+    "connections": [
+      {
+        "stationId": "republique",
+        "line": "11"
+      },
+      {
+        "stationId": "belleville",
+        "line": "11"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "grands-boulevards",
+    "name": "Grands Boulevards",
+    "lat": 48.8714,
+    "lon": 2.3438,
+    "lines": [
+      "8",
+      "9"
+    ],
+    "connections": [
+      {
+        "stationId": "richelieu-drouot",
+        "line": "8"
+      },
+      {
+        "stationId": "bonne-nouvelle",
+        "line": "8"
+      },
+      {
+        "stationId": "richelieu-drouot",
+        "line": "9"
+      },
+      {
+        "stationId": "bonne-nouvelle",
+        "line": "9"
+      }
+    ],
+    "isHub": true
+  },
+  {
+    "id": "guy-moquet",
+    "name": "Guy Môquet",
+    "lat": 48.8924,
+    "lon": 2.3271,
+    "lines": [
+      "13"
+    ],
+    "connections": [
+      {
+        "stationId": "porte-de-saint-ouen",
+        "line": "13"
+      },
+      {
+        "stationId": "la-fourche",
+        "line": "13"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "havre-caumartin",
+    "name": "Havre – Caumartin",
+    "lat": 48.8735,
+    "lon": 2.3281,
+    "lines": [
+      "3",
+      "9"
+    ],
+    "connections": [
+      {
+        "stationId": "saint-lazare",
+        "line": "3"
+      },
+      {
+        "stationId": "opera",
+        "line": "3"
+      },
+      {
+        "stationId": "saint-augustin",
+        "line": "9"
+      },
+      {
+        "stationId": "chaussee-d-antin-la-fayette",
+        "line": "9"
+      }
+    ],
+    "isHub": true
+  },
+  {
+    "id": "hoche",
+    "name": "Hoche",
+    "lat": 48.8914,
+    "lon": 2.4031,
+    "lines": [
+      "5"
+    ],
+    "connections": [
+      {
+        "stationId": "eglise-de-pantin",
+        "line": "5"
+      },
+      {
+        "stationId": "porte-de-pantin",
+        "line": "5"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "hopital-bicetre",
+    "name": "Hôpital Bicêtre",
+    "lat": 48.8095,
+    "lon": 2.3526,
+    "lines": [
+      "14"
+    ],
+    "connections": [
+      {
+        "stationId": "maison-blanche",
+        "line": "14"
+      },
+      {
+        "stationId": "villejuif-gustave-roussy",
+        "line": "14"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "hotel-de-ville",
+    "name": "Hôtel de Ville",
+    "lat": 48.8574,
+    "lon": 2.3516,
+    "lines": [
+      "1",
+      "11"
+    ],
+    "connections": [
+      {
+        "stationId": "chatelet",
+        "line": "1"
+      },
+      {
+        "stationId": "saint-paul",
+        "line": "1"
+      },
+      {
+        "stationId": "chatelet",
+        "line": "11"
+      },
+      {
+        "stationId": "rambuteau",
+        "line": "11"
+      }
+    ],
+    "isHub": true
+  },
+  {
+    "id": "iena",
+    "name": "Iéna",
+    "lat": 48.8646,
+    "lon": 2.2934,
+    "lines": [
+      "9"
+    ],
+    "connections": [
+      {
+        "stationId": "trocadero",
+        "line": "9"
+      },
+      {
+        "stationId": "alma-marceau",
+        "line": "9"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "invalides",
+    "name": "Invalides",
+    "lat": 48.8612,
+    "lon": 2.3144,
+    "lines": [
+      "8",
+      "13"
+    ],
+    "connections": [
+      {
+        "stationId": "la-tour-maubourg",
+        "line": "8"
+      },
+      {
+        "stationId": "concorde",
+        "line": "8"
+      },
+      {
+        "stationId": "champs-elysees-clemenceau",
+        "line": "13"
+      },
+      {
+        "stationId": "varenne",
+        "line": "13"
+      }
+    ],
+    "isHub": true
+  },
+  {
+    "id": "jacques-bonsergent",
+    "name": "Jacques Bonsergent",
+    "lat": 48.8712,
+    "lon": 2.3609,
+    "lines": [
+      "5"
+    ],
+    "connections": [
+      {
+        "stationId": "gare-de-l-est",
+        "line": "5"
+      },
+      {
+        "stationId": "republique",
+        "line": "5"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "jasmin",
+    "name": "Jasmin",
+    "lat": 48.8517,
+    "lon": 2.2681,
+    "lines": [
+      "9"
+    ],
+    "connections": [
+      {
+        "stationId": "michel-ange-auteuil",
+        "line": "9"
+      },
+      {
+        "stationId": "ranelagh",
+        "line": "9"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "jaures",
+    "name": "Jaurès",
+    "lat": 48.8819,
+    "lon": 2.3705,
+    "lines": [
+      "2",
+      "5",
+      "7bis"
+    ],
+    "connections": [
+      {
+        "stationId": "stalingrad",
+        "line": "2"
+      },
+      {
+        "stationId": "colonel-fabien",
+        "line": "2"
+      },
+      {
+        "stationId": "laumiere",
+        "line": "5"
+      },
+      {
+        "stationId": "stalingrad",
+        "line": "5"
+      },
+      {
+        "stationId": "louis-blanc",
+        "line": "7bis"
+      },
+      {
+        "stationId": "bolivar",
+        "line": "7bis"
+      }
+    ],
+    "isHub": true
+  },
+  {
+    "id": "javel-andre-citroen",
+    "name": "Javel – André Citroën",
+    "lat": 48.8461,
+    "lon": 2.2778,
+    "lines": [
+      "10"
+    ],
+    "connections": [
+      {
+        "stationId": "eglise-d-auteuil",
+        "line": "10"
+      },
+      {
+        "stationId": "charles-michels",
+        "line": "10"
+      },
+      {
+        "stationId": "mirabeau",
+        "line": "10"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "jourdain",
+    "name": "Jourdain",
+    "lat": 48.8752,
+    "lon": 2.3895,
+    "lines": [
+      "11"
+    ],
+    "connections": [
+      {
+        "stationId": "pyrenees",
+        "line": "11"
+      },
+      {
+        "stationId": "place-des-fetes",
+        "line": "11"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "jules-joffrin",
+    "name": "Jules Joffrin",
+    "lat": 48.8924,
+    "lon": 2.3446,
+    "lines": [
+      "12"
+    ],
+    "connections": [
+      {
+        "stationId": "marcadet-poissonniers",
+        "line": "12"
+      },
+      {
+        "stationId": "lamarck-caulaincourt",
+        "line": "12"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "jussieu",
+    "name": "Jussieu",
+    "lat": 48.8461,
+    "lon": 2.3547,
+    "lines": [
+      "7",
+      "10"
+    ],
+    "connections": [
+      {
+        "stationId": "sully-morland",
+        "line": "7"
+      },
+      {
+        "stationId": "place-monge",
+        "line": "7"
+      },
+      {
+        "stationId": "cardinal-lemoine",
+        "line": "10"
+      },
+      {
+        "stationId": "gare-d-austerlitz",
+        "line": "10"
+      }
+    ],
+    "isHub": true
+  },
+  {
+    "id": "kleber",
+    "name": "Klèber",
+    "lat": 48.8709,
+    "lon": 2.2932,
+    "lines": [
+      "6"
+    ],
+    "connections": [
+      {
+        "stationId": "charles-de-gaulle-etoile",
+        "line": "6"
+      },
+      {
+        "stationId": "boissiere",
+        "line": "6"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "l-hay-les-roses",
+    "name": "L'Haÿ-les-Roses",
+    "lat": 48.7755,
+    "lon": 2.3489,
+    "lines": [
+      "14"
+    ],
+    "connections": [
+      {
+        "stationId": "villejuif-gustave-roussy",
+        "line": "14"
+      },
+      {
+        "stationId": "chevilly-larue",
+        "line": "14"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "la-chapelle",
+    "name": "La Chapelle",
+    "lat": 48.8844,
+    "lon": 2.3601,
+    "lines": [
+      "2"
+    ],
+    "connections": [
+      {
+        "stationId": "barbes-rochechouart",
+        "line": "2"
+      },
+      {
+        "stationId": "stalingrad",
+        "line": "2"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "la-courneuve-8-mai-1945",
+    "name": "La Courneuve – 8 Mai 1945",
+    "lat": 48.9206,
+    "lon": 2.4105,
+    "lines": [
+      "7"
+    ],
+    "connections": [
+      {
+        "stationId": "fort-d-aubervilliers",
+        "line": "7"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "la-defense",
+    "name": "La Défense",
+    "lat": 48.8918,
+    "lon": 2.2379,
+    "lines": [
+      "1"
+    ],
+    "connections": [
+      {
+        "stationId": "esplanade-de-la-defense",
+        "line": "1"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "la-dhuys",
+    "name": "La Dhuys",
+    "lat": 48.8781,
+    "lon": 2.4658,
+    "lines": [
+      "11"
+    ],
+    "connections": [
+      {
+        "stationId": "montreuil-hopital",
+        "line": "11"
+      },
+      {
+        "stationId": "coteaux-beauclair",
+        "line": "11"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "la-fourche",
+    "name": "La Fourche",
+    "lat": 48.8872,
+    "lon": 2.3262,
+    "lines": [
+      "13"
+    ],
+    "connections": [
+      {
+        "stationId": "brochant",
+        "line": "13"
+      },
+      {
+        "stationId": "place-de-clichy",
+        "line": "13"
+      },
+      {
+        "stationId": "guy-moquet",
+        "line": "13"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "la-motte-picquet-grenelle",
+    "name": "La Motte-Picquet – Grenelle",
+    "lat": 48.8491,
+    "lon": 2.2981,
+    "lines": [
+      "6",
+      "8",
+      "10"
+    ],
+    "connections": [
+      {
+        "stationId": "dupleix",
+        "line": "6"
+      },
+      {
+        "stationId": "cambronne",
+        "line": "6"
+      },
+      {
+        "stationId": "commerce",
+        "line": "8"
+      },
+      {
+        "stationId": "ecole-militaire",
+        "line": "8"
+      },
+      {
+        "stationId": "avenue-emile-zola",
+        "line": "10"
+      },
+      {
+        "stationId": "segur",
+        "line": "10"
+      }
+    ],
+    "isHub": true
+  },
+  {
+    "id": "la-muette",
+    "name": "La Muette",
+    "lat": 48.8576,
+    "lon": 2.273,
+    "lines": [
+      "9"
+    ],
+    "connections": [
+      {
+        "stationId": "ranelagh",
+        "line": "9"
+      },
+      {
+        "stationId": "rue-de-la-pompe",
+        "line": "9"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "la-tour-maubourg",
+    "name": "La Tour-Maubourg",
+    "lat": 48.8576,
+    "lon": 2.3106,
+    "lines": [
+      "8"
+    ],
+    "connections": [
+      {
+        "stationId": "ecole-militaire",
+        "line": "8"
+      },
+      {
+        "stationId": "invalides",
+        "line": "8"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "lamarck-caulaincourt",
+    "name": "Lamarck – Caulaincourt",
+    "lat": 48.8897,
+    "lon": 2.3385,
+    "lines": [
+      "12"
+    ],
+    "connections": [
+      {
+        "stationId": "jules-joffrin",
+        "line": "12"
+      },
+      {
+        "stationId": "abbesses",
+        "line": "12"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "laumiere",
+    "name": "Laumière",
+    "lat": 48.8847,
+    "lon": 2.3787,
+    "lines": [
+      "5"
+    ],
+    "connections": [
+      {
+        "stationId": "ourcq",
+        "line": "5"
+      },
+      {
+        "stationId": "jaures",
+        "line": "5"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "le-kremlin-bicetre",
+    "name": "Le Kremlin-Bicêtre",
+    "lat": 48.8103,
+    "lon": 2.362,
+    "lines": [
+      "7"
+    ],
+    "connections": [
+      {
+        "stationId": "maison-blanche",
+        "line": "7"
+      },
+      {
+        "stationId": "villejuif-leo-lagrange",
+        "line": "7"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "le-peletier",
+    "name": "Le Peletier",
+    "lat": 48.8748,
+    "lon": 2.3404,
+    "lines": [
+      "7"
+    ],
+    "connections": [
+      {
+        "stationId": "cadet",
+        "line": "7"
+      },
+      {
+        "stationId": "chaussee-d-antin-la-fayette",
+        "line": "7"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "ledru-rollin",
+    "name": "Ledru-Rollin",
+    "lat": 48.8513,
+    "lon": 2.3766,
+    "lines": [
+      "8"
+    ],
+    "connections": [
+      {
+        "stationId": "bastille",
+        "line": "8"
+      },
+      {
+        "stationId": "faidherbe-chaligny",
+        "line": "8"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "les-agnettes",
+    "name": "Les Agnettes",
+    "lat": 48.9227,
+    "lon": 2.2869,
+    "lines": [
+      "13"
+    ],
+    "connections": [
+      {
+        "stationId": "les-courtilles",
+        "line": "13"
+      },
+      {
+        "stationId": "gabriel-peri",
+        "line": "13"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "les-courtilles",
+    "name": "Les Courtilles",
+    "lat": 48.9306,
+    "lon": 2.2846,
+    "lines": [
+      "13"
+    ],
+    "connections": [
+      {
+        "stationId": "les-agnettes",
+        "line": "13"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "les-gobelins",
+    "name": "Les Gobelins",
+    "lat": 48.8359,
+    "lon": 2.3522,
+    "lines": [
+      "7"
+    ],
+    "connections": [
+      {
+        "stationId": "censier-daubenton",
+        "line": "7"
+      },
+      {
+        "stationId": "place-d-italie",
+        "line": "7"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "les-halles",
+    "name": "Les Halles",
+    "lat": 48.8621,
+    "lon": 2.3464,
+    "lines": [
+      "4"
+    ],
+    "connections": [
+      {
+        "stationId": "etienne-marcel",
+        "line": "4"
+      },
+      {
+        "stationId": "chatelet",
+        "line": "4"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "les-sablons",
+    "name": "Les Sablons",
+    "lat": 48.8811,
+    "lon": 2.2725,
+    "lines": [
+      "1"
+    ],
+    "connections": [
+      {
+        "stationId": "pont-de-neuilly",
+        "line": "1"
+      },
+      {
+        "stationId": "porte-maillot",
+        "line": "1"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "liberte",
+    "name": "Liberté",
+    "lat": 48.8259,
+    "lon": 2.4069,
+    "lines": [
+      "8"
+    ],
+    "connections": [
+      {
+        "stationId": "porte-de-charenton",
+        "line": "8"
+      },
+      {
+        "stationId": "charenton-ecoles",
+        "line": "8"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "liege",
+    "name": "Liège",
+    "lat": 48.8797,
+    "lon": 2.3269,
+    "lines": [
+      "13"
+    ],
+    "connections": [
+      {
+        "stationId": "place-de-clichy",
+        "line": "13"
+      },
+      {
+        "stationId": "saint-lazare",
+        "line": "13"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "louis-blanc",
+    "name": "Louis Blanc",
+    "lat": 48.8814,
+    "lon": 2.3649,
+    "lines": [
+      "7",
+      "7bis"
+    ],
+    "connections": [
+      {
+        "stationId": "stalingrad",
+        "line": "7"
+      },
+      {
+        "stationId": "chateau-landon",
+        "line": "7"
+      },
+      {
+        "stationId": "jaures",
+        "line": "7bis"
+      }
+    ],
+    "isHub": true
+  },
+  {
+    "id": "louise-michel",
+    "name": "Louise Michel",
+    "lat": 48.889,
+    "lon": 2.2881,
+    "lines": [
+      "3"
+    ],
+    "connections": [
+      {
+        "stationId": "anatole-france",
+        "line": "3"
+      },
+      {
+        "stationId": "porte-de-champerret",
+        "line": "3"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "lourmel",
+    "name": "Lourmel",
+    "lat": 48.8387,
+    "lon": 2.2823,
+    "lines": [
+      "8"
+    ],
+    "connections": [
+      {
+        "stationId": "balard",
+        "line": "8"
+      },
+      {
+        "stationId": "boucicaut",
+        "line": "8"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "louvre-rivoli",
+    "name": "Louvre – Rivoli",
+    "lat": 48.8609,
+    "lon": 2.3411,
+    "lines": [
+      "1"
+    ],
+    "connections": [
+      {
+        "stationId": "palais-royal-musee-du-louvre",
+        "line": "1"
+      },
+      {
+        "stationId": "chatelet",
+        "line": "1"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "mabillon",
+    "name": "Mabillon",
+    "lat": 48.8529,
+    "lon": 2.3352,
+    "lines": [
+      "10"
+    ],
+    "connections": [
+      {
+        "stationId": "sevres-babylone",
+        "line": "10"
+      },
+      {
+        "stationId": "odeon",
+        "line": "10"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "madeleine",
+    "name": "Madeleine",
+    "lat": 48.8698,
+    "lon": 2.3249,
+    "lines": [
+      "8",
+      "12",
+      "14"
+    ],
+    "connections": [
+      {
+        "stationId": "concorde",
+        "line": "8"
+      },
+      {
+        "stationId": "opera",
+        "line": "8"
+      },
+      {
+        "stationId": "saint-lazare",
+        "line": "12"
+      },
+      {
+        "stationId": "concorde",
+        "line": "12"
+      },
+      {
+        "stationId": "saint-lazare",
+        "line": "14"
+      },
+      {
+        "stationId": "pyramides",
+        "line": "14"
+      }
+    ],
+    "isHub": true
+  },
+  {
+    "id": "mairie-d-aubervilliers",
+    "name": "Mairie d'Aubervilliers",
+    "lat": 48.9141,
+    "lon": 2.3826,
+    "lines": [
+      "12"
+    ],
+    "connections": [
+      {
+        "stationId": "aime-cesaire",
+        "line": "12"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "mairie-d-issy",
+    "name": "Mairie d'Issy",
+    "lat": 48.8242,
+    "lon": 2.2734,
+    "lines": [
+      "12"
+    ],
+    "connections": [
+      {
+        "stationId": "corentin-celton",
+        "line": "12"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "mairie-d-ivry",
+    "name": "Mairie d'Ivry",
+    "lat": 48.8112,
+    "lon": 2.3843,
+    "lines": [
+      "7"
+    ],
+    "connections": [
+      {
+        "stationId": "pierre-et-marie-curie",
+        "line": "7"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "mairie-de-clichy",
+    "name": "Mairie de Clichy",
+    "lat": 48.9039,
+    "lon": 2.3059,
+    "lines": [
+      "13"
+    ],
+    "connections": [
+      {
+        "stationId": "gabriel-peri",
+        "line": "13"
+      },
+      {
+        "stationId": "porte-de-clichy",
+        "line": "13"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "mairie-de-montreuil",
+    "name": "Mairie de Montreuil",
+    "lat": 48.8622,
+    "lon": 2.4414,
+    "lines": [
+      "9"
+    ],
+    "connections": [
+      {
+        "stationId": "croix-de-chavaux",
+        "line": "9"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "mairie-de-montrouge",
+    "name": "Mairie de Montrouge",
+    "lat": 48.8184,
+    "lon": 2.3198,
+    "lines": [
+      "4"
+    ],
+    "connections": [
+      {
+        "stationId": "porte-d-orleans",
+        "line": "4"
+      },
+      {
+        "stationId": "barbara",
+        "line": "4"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "mairie-de-saint-ouen",
+    "name": "Mairie de Saint-Ouen",
+    "lat": 48.9118,
+    "lon": 2.3338,
+    "lines": [
+      "13",
+      "14"
+    ],
+    "connections": [
+      {
+        "stationId": "carrefour-pleyel",
+        "line": "13"
+      },
+      {
+        "stationId": "garibaldi",
+        "line": "13"
+      },
+      {
+        "stationId": "saint-denis-pleyel",
+        "line": "14"
+      },
+      {
+        "stationId": "porte-de-clichy",
+        "line": "14"
+      }
+    ],
+    "isHub": true
+  },
+  {
+    "id": "mairie-des-lilas",
+    "name": "Mairie des Lilas",
+    "lat": 48.8799,
+    "lon": 2.4167,
+    "lines": [
+      "11"
+    ],
+    "connections": [
+      {
+        "stationId": "porte-des-lilas",
+        "line": "11"
+      },
+      {
+        "stationId": "serge-gainsbourg",
+        "line": "11"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "maison-blanche",
+    "name": "Maison Blanche",
+    "lat": 48.8224,
+    "lon": 2.3587,
+    "lines": [
+      "7",
+      "14"
+    ],
+    "connections": [
+      {
+        "stationId": "tolbiac",
+        "line": "7"
+      },
+      {
+        "stationId": "porte-d-italie",
+        "line": "7"
+      },
+      {
+        "stationId": "le-kremlin-bicetre",
+        "line": "7"
+      },
+      {
+        "stationId": "olympiades",
+        "line": "14"
+      },
+      {
+        "stationId": "hopital-bicetre",
+        "line": "14"
+      }
+    ],
+    "isHub": true
+  },
+  {
+    "id": "maisons-alfort-les-juilliottes",
+    "name": "Maisons-Alfort – Les Juilliottes",
+    "lat": 48.8025,
+    "lon": 2.4461,
+    "lines": [
+      "8"
+    ],
+    "connections": [
+      {
+        "stationId": "maisons-alfort-stade",
+        "line": "8"
+      },
+      {
+        "stationId": "creteil-l-echat",
+        "line": "8"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "maisons-alfort-stade",
+    "name": "Maisons-Alfort – Stade",
+    "lat": 48.8086,
+    "lon": 2.4357,
+    "lines": [
+      "8"
+    ],
+    "connections": [
+      {
+        "stationId": "ecole-veterinaire-de-maisons-alfort",
+        "line": "8"
+      },
+      {
+        "stationId": "maisons-alfort-les-juilliottes",
+        "line": "8"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "malakoff-plateau-de-vanves",
+    "name": "Malakoff – Plateau de Vanves",
+    "lat": 48.8224,
+    "lon": 2.299,
+    "lines": [
+      "13"
+    ],
+    "connections": [
+      {
+        "stationId": "porte-de-vanves",
+        "line": "13"
+      },
+      {
+        "stationId": "malakoff-rue-etienne-dolet",
+        "line": "13"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "malakoff-rue-etienne-dolet",
+    "name": "Malakoff – Rue Étienne Dolet",
+    "lat": 48.8147,
+    "lon": 2.3023,
+    "lines": [
+      "13"
+    ],
+    "connections": [
+      {
+        "stationId": "malakoff-plateau-de-vanves",
+        "line": "13"
+      },
+      {
+        "stationId": "chatillon-montrouge",
+        "line": "13"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "malesherbes",
+    "name": "Malesherbes",
+    "lat": 48.8826,
+    "lon": 2.3113,
+    "lines": [
+      "3"
+    ],
+    "connections": [
+      {
+        "stationId": "wagram",
+        "line": "3"
+      },
+      {
+        "stationId": "villiers",
+        "line": "3"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "maraichers",
+    "name": "Maraîchers",
+    "lat": 48.8527,
+    "lon": 2.4069,
+    "lines": [
+      "9"
+    ],
+    "connections": [
+      {
+        "stationId": "buzenval",
+        "line": "9"
+      },
+      {
+        "stationId": "porte-de-montreuil",
+        "line": "9"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "marcadet-poissonniers",
+    "name": "Marcadet – Poissonniers",
+    "lat": 48.8913,
+    "lon": 2.3496,
+    "lines": [
+      "4",
+      "12"
+    ],
+    "connections": [
+      {
+        "stationId": "simplon",
+        "line": "4"
+      },
+      {
+        "stationId": "chateau-rouge",
+        "line": "4"
+      },
+      {
+        "stationId": "marx-dormoy",
+        "line": "12"
+      },
+      {
+        "stationId": "jules-joffrin",
+        "line": "12"
+      }
+    ],
+    "isHub": true
+  },
+  {
+    "id": "marcel-sembat",
+    "name": "Marcel Sembat",
+    "lat": 48.8338,
+    "lon": 2.2435,
+    "lines": [
+      "9"
+    ],
+    "connections": [
+      {
+        "stationId": "billancourt",
+        "line": "9"
+      },
+      {
+        "stationId": "porte-de-saint-cloud",
+        "line": "9"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "marx-dormoy",
+    "name": "Marx Dormoy",
+    "lat": 48.8906,
+    "lon": 2.36,
+    "lines": [
+      "12"
+    ],
+    "connections": [
+      {
+        "stationId": "porte-de-la-chapelle",
+        "line": "12"
+      },
+      {
+        "stationId": "marcadet-poissonniers",
+        "line": "12"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "maubert-mutualite",
+    "name": "Maubert – Mutualité",
+    "lat": 48.8498,
+    "lon": 2.3489,
+    "lines": [
+      "10"
+    ],
+    "connections": [
+      {
+        "stationId": "cluny-la-sorbonne",
+        "line": "10"
+      },
+      {
+        "stationId": "cardinal-lemoine",
+        "line": "10"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "menilmontant",
+    "name": "Ménilmontant",
+    "lat": 48.8664,
+    "lon": 2.3836,
+    "lines": [
+      "2"
+    ],
+    "connections": [
+      {
+        "stationId": "couronnes",
+        "line": "2"
+      },
+      {
+        "stationId": "pere-lachaise",
+        "line": "2"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "michel-bizot",
+    "name": "Michel Bizot",
+    "lat": 48.8367,
+    "lon": 2.4004,
+    "lines": [
+      "8"
+    ],
+    "connections": [
+      {
+        "stationId": "daumesnil",
+        "line": "8"
+      },
+      {
+        "stationId": "porte-doree",
+        "line": "8"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "michel-ange-auteuil",
+    "name": "Michel-Ange – Auteuil",
+    "lat": 48.8479,
+    "lon": 2.2644,
+    "lines": [
+      "9",
+      "10"
+    ],
+    "connections": [
+      {
+        "stationId": "michel-ange-molitor",
+        "line": "9"
+      },
+      {
+        "stationId": "jasmin",
+        "line": "9"
+      },
+      {
+        "stationId": "porte-d-auteuil",
+        "line": "10"
+      },
+      {
+        "stationId": "eglise-d-auteuil",
+        "line": "10"
+      }
+    ],
+    "isHub": true
+  },
+  {
+    "id": "michel-ange-molitor",
+    "name": "Michel-Ange – Molitor",
+    "lat": 48.8449,
+    "lon": 2.2619,
+    "lines": [
+      "9",
+      "10"
+    ],
+    "connections": [
+      {
+        "stationId": "exelmans",
+        "line": "9"
+      },
+      {
+        "stationId": "michel-ange-auteuil",
+        "line": "9"
+      },
+      {
+        "stationId": "boulogne-jean-jaures",
+        "line": "10"
+      },
+      {
+        "stationId": "chardon-lagache",
+        "line": "10"
+      }
+    ],
+    "isHub": true
+  },
+  {
+    "id": "mirabeau",
+    "name": "Mirabeau",
+    "lat": 48.8457,
+    "lon": 2.2725,
+    "lines": [
+      "10"
+    ],
+    "connections": [
+      {
+        "stationId": "chardon-lagache",
+        "line": "10"
+      },
+      {
+        "stationId": "javel-andre-citroen",
+        "line": "10"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "miromesnil",
+    "name": "Miromesnil",
+    "lat": 48.8736,
+    "lon": 2.3149,
+    "lines": [
+      "9",
+      "13"
+    ],
+    "connections": [
+      {
+        "stationId": "saint-philippe-du-roule",
+        "line": "9"
+      },
+      {
+        "stationId": "saint-augustin",
+        "line": "9"
+      },
+      {
+        "stationId": "saint-lazare",
+        "line": "13"
+      },
+      {
+        "stationId": "champs-elysees-clemenceau",
+        "line": "13"
+      }
+    ],
+    "isHub": true
+  },
+  {
+    "id": "monceau",
+    "name": "Monceau",
+    "lat": 48.8804,
+    "lon": 2.3088,
+    "lines": [
+      "2"
+    ],
+    "connections": [
+      {
+        "stationId": "courcelles",
+        "line": "2"
+      },
+      {
+        "stationId": "villiers",
+        "line": "2"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "montgallet",
+    "name": "Montgallet",
+    "lat": 48.8444,
+    "lon": 2.3896,
+    "lines": [
+      "8"
+    ],
+    "connections": [
+      {
+        "stationId": "reuilly-diderot",
+        "line": "8"
+      },
+      {
+        "stationId": "daumesnil",
+        "line": "8"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "montparnasse-bienvenue",
+    "name": "Montparnasse – Bienvenüe",
+    "lat": 48.8427,
+    "lon": 2.322,
+    "lines": [
+      "4",
+      "6",
+      "12",
+      "13"
+    ],
+    "connections": [
+      {
+        "stationId": "saint-placide",
+        "line": "4"
+      },
+      {
+        "stationId": "vavin",
+        "line": "4"
+      },
+      {
+        "stationId": "pasteur",
+        "line": "6"
+      },
+      {
+        "stationId": "edgar-quinet",
+        "line": "6"
+      },
+      {
+        "stationId": "notre-dame-des-champs",
+        "line": "12"
+      },
+      {
+        "stationId": "falguiere",
+        "line": "12"
+      },
+      {
+        "stationId": "duroc",
+        "line": "13"
+      },
+      {
+        "stationId": "gaite",
+        "line": "13"
+      }
+    ],
+    "isHub": true
+  },
+  {
+    "id": "montreuil-hopital",
+    "name": "Montreuil – Hôpital",
+    "lat": 48.8758,
+    "lon": 2.4545,
+    "lines": [
+      "11"
+    ],
+    "connections": [
+      {
+        "stationId": "romainville-carnot",
+        "line": "11"
+      },
+      {
+        "stationId": "la-dhuys",
+        "line": "11"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "mouton-duvernet",
+    "name": "Mouton-Duvernet",
+    "lat": 48.8315,
+    "lon": 2.33,
+    "lines": [
+      "4"
+    ],
+    "connections": [
+      {
+        "stationId": "denfert-rochereau",
+        "line": "4"
+      },
+      {
+        "stationId": "alesia",
+        "line": "4"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "nation",
+    "name": "Nation",
+    "lat": 48.8484,
+    "lon": 2.3959,
+    "lines": [
+      "1",
+      "2",
+      "6",
+      "9"
+    ],
+    "connections": [
+      {
+        "stationId": "reuilly-diderot",
+        "line": "1"
+      },
+      {
+        "stationId": "porte-de-vincennes",
+        "line": "1"
+      },
+      {
+        "stationId": "avron",
+        "line": "2"
+      },
+      {
+        "stationId": "picpus",
+        "line": "6"
+      },
+      {
+        "stationId": "rue-des-boulets",
+        "line": "9"
+      },
+      {
+        "stationId": "buzenval",
+        "line": "9"
+      }
+    ],
+    "isHub": true
+  },
+  {
+    "id": "nationale",
+    "name": "Nationale",
+    "lat": 48.8331,
+    "lon": 2.3626,
+    "lines": [
+      "6"
+    ],
+    "connections": [
+      {
+        "stationId": "place-d-italie",
+        "line": "6"
+      },
+      {
+        "stationId": "chevaleret",
+        "line": "6"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "notre-dame-de-lorette",
+    "name": "Notre-Dame-de-Lorette",
+    "lat": 48.8762,
+    "lon": 2.3387,
+    "lines": [
+      "12"
+    ],
+    "connections": [
+      {
+        "stationId": "saint-georges",
+        "line": "12"
+      },
+      {
+        "stationId": "trinite-d-estienne-d-orves",
+        "line": "12"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "notre-dame-des-champs",
+    "name": "Notre-Dame-des-Champs",
+    "lat": 48.8444,
+    "lon": 2.3287,
+    "lines": [
+      "12"
+    ],
+    "connections": [
+      {
+        "stationId": "rennes",
+        "line": "12"
+      },
+      {
+        "stationId": "montparnasse-bienvenue",
+        "line": "12"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "oberkampf",
+    "name": "Oberkampf",
+    "lat": 48.8648,
+    "lon": 2.3683,
+    "lines": [
+      "5",
+      "9"
+    ],
+    "connections": [
+      {
+        "stationId": "republique",
+        "line": "5"
+      },
+      {
+        "stationId": "richard-lenoir",
+        "line": "5"
+      },
+      {
+        "stationId": "republique",
+        "line": "9"
+      },
+      {
+        "stationId": "saint-ambroise",
+        "line": "9"
+      }
+    ],
+    "isHub": true
+  },
+  {
+    "id": "odeon",
+    "name": "Odéon",
+    "lat": 48.8523,
+    "lon": 2.3388,
+    "lines": [
+      "4",
+      "10"
+    ],
+    "connections": [
+      {
+        "stationId": "saint-michel",
+        "line": "4"
+      },
+      {
+        "stationId": "saint-germain-des-pres",
+        "line": "4"
+      },
+      {
+        "stationId": "mabillon",
+        "line": "10"
+      },
+      {
+        "stationId": "cluny-la-sorbonne",
+        "line": "10"
+      }
+    ],
+    "isHub": true
+  },
+  {
+    "id": "olympiades",
+    "name": "Olympiades",
+    "lat": 48.8269,
+    "lon": 2.3672,
+    "lines": [
+      "14"
+    ],
+    "connections": [
+      {
+        "stationId": "bibliotheque-francois-mitterrand",
+        "line": "14"
+      },
+      {
+        "stationId": "maison-blanche",
+        "line": "14"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "opera",
+    "name": "Opéra",
+    "lat": 48.8706,
+    "lon": 2.3324,
+    "lines": [
+      "3",
+      "7",
+      "8"
+    ],
+    "connections": [
+      {
+        "stationId": "havre-caumartin",
+        "line": "3"
+      },
+      {
+        "stationId": "quatre-septembre",
+        "line": "3"
+      },
+      {
+        "stationId": "chaussee-d-antin-la-fayette",
+        "line": "7"
+      },
+      {
+        "stationId": "pyramides",
+        "line": "7"
+      },
+      {
+        "stationId": "madeleine",
+        "line": "8"
+      },
+      {
+        "stationId": "richelieu-drouot",
+        "line": "8"
+      }
+    ],
+    "isHub": true
+  },
+  {
+    "id": "ourcq",
+    "name": "Ourcq",
+    "lat": 48.8869,
+    "lon": 2.3859,
+    "lines": [
+      "5"
+    ],
+    "connections": [
+      {
+        "stationId": "porte-de-pantin",
+        "line": "5"
+      },
+      {
+        "stationId": "laumiere",
+        "line": "5"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "palais-royal-musee-du-louvre",
+    "name": "Palais Royal – Musée du Louvre",
+    "lat": 48.8626,
+    "lon": 2.3361,
+    "lines": [
+      "1",
+      "7"
+    ],
+    "connections": [
+      {
+        "stationId": "tuileries",
+        "line": "1"
+      },
+      {
+        "stationId": "louvre-rivoli",
+        "line": "1"
+      },
+      {
+        "stationId": "pyramides",
+        "line": "7"
+      },
+      {
+        "stationId": "pont-neuf",
+        "line": "7"
+      }
+    ],
+    "isHub": true
+  },
+  {
+    "id": "parmentier",
+    "name": "Parmentier",
+    "lat": 48.8653,
+    "lon": 2.3744,
+    "lines": [
+      "3"
+    ],
+    "connections": [
+      {
+        "stationId": "republique",
+        "line": "3"
+      },
+      {
+        "stationId": "rue-saint-maur",
+        "line": "3"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "passy",
+    "name": "Passy",
+    "lat": 48.8576,
+    "lon": 2.2856,
+    "lines": [
+      "6"
+    ],
+    "connections": [
+      {
+        "stationId": "trocadero",
+        "line": "6"
+      },
+      {
+        "stationId": "bir-hakeim",
+        "line": "6"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "pasteur",
+    "name": "Pasteur",
+    "lat": 48.8428,
+    "lon": 2.3129,
+    "lines": [
+      "6",
+      "12"
+    ],
+    "connections": [
+      {
+        "stationId": "sevres-lecourbe",
+        "line": "6"
+      },
+      {
+        "stationId": "montparnasse-bienvenue",
+        "line": "6"
+      },
+      {
+        "stationId": "falguiere",
+        "line": "12"
+      },
+      {
+        "stationId": "volontaires",
+        "line": "12"
+      }
+    ],
+    "isHub": true
+  },
+  {
+    "id": "pelleport",
+    "name": "Pelleport",
+    "lat": 48.8687,
+    "lon": 2.4017,
+    "lines": [
+      "3bis"
+    ],
+    "connections": [
+      {
+        "stationId": "gambetta",
+        "line": "3bis"
+      },
+      {
+        "stationId": "saint-fargeau",
+        "line": "3bis"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "pere-lachaise",
+    "name": "Père Lachaise",
+    "lat": 48.8629,
+    "lon": 2.3873,
+    "lines": [
+      "2",
+      "3"
+    ],
+    "connections": [
+      {
+        "stationId": "menilmontant",
+        "line": "2"
+      },
+      {
+        "stationId": "philippe-auguste",
+        "line": "2"
+      },
+      {
+        "stationId": "rue-saint-maur",
+        "line": "3"
+      },
+      {
+        "stationId": "gambetta",
+        "line": "3"
+      }
+    ],
+    "isHub": true
+  },
+  {
+    "id": "pereire",
+    "name": "Pereire",
+    "lat": 48.8847,
+    "lon": 2.2992,
+    "lines": [
+      "3"
+    ],
+    "connections": [
+      {
+        "stationId": "porte-de-champerret",
+        "line": "3"
+      },
+      {
+        "stationId": "wagram",
+        "line": "3"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "pernety",
+    "name": "Pernety",
+    "lat": 48.8342,
+    "lon": 2.3183,
+    "lines": [
+      "13"
+    ],
+    "connections": [
+      {
+        "stationId": "gaite",
+        "line": "13"
+      },
+      {
+        "stationId": "plaisance",
+        "line": "13"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "philippe-auguste",
+    "name": "Philippe Auguste",
+    "lat": 48.8581,
+    "lon": 2.3902,
+    "lines": [
+      "2"
+    ],
+    "connections": [
+      {
+        "stationId": "pere-lachaise",
+        "line": "2"
+      },
+      {
+        "stationId": "alexandre-dumas",
+        "line": "2"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "picpus",
+    "name": "Picpus",
+    "lat": 48.8451,
+    "lon": 2.401,
+    "lines": [
+      "6"
+    ],
+    "connections": [
+      {
+        "stationId": "bel-air",
+        "line": "6"
+      },
+      {
+        "stationId": "nation",
+        "line": "6"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "pierre-et-marie-curie",
+    "name": "Pierre et Marie Curie",
+    "lat": 48.8159,
+    "lon": 2.3782,
+    "lines": [
+      "7"
+    ],
+    "connections": [
+      {
+        "stationId": "porte-d-ivry",
+        "line": "7"
+      },
+      {
+        "stationId": "mairie-d-ivry",
+        "line": "7"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "pigalle",
+    "name": "Pigalle",
+    "lat": 48.8822,
+    "lon": 2.3376,
+    "lines": [
+      "2",
+      "12"
+    ],
+    "connections": [
+      {
+        "stationId": "blanche",
+        "line": "2"
+      },
+      {
+        "stationId": "anvers",
+        "line": "2"
+      },
+      {
+        "stationId": "abbesses",
+        "line": "12"
+      },
+      {
+        "stationId": "saint-georges",
+        "line": "12"
+      }
+    ],
+    "isHub": true
+  },
+  {
+    "id": "place-d-italie",
+    "name": "Place d'Italie",
+    "lat": 48.8313,
+    "lon": 2.3556,
+    "lines": [
+      "5",
+      "6",
+      "7"
+    ],
+    "connections": [
+      {
+        "stationId": "campo-formio",
+        "line": "5"
+      },
+      {
+        "stationId": "corvisart",
+        "line": "6"
+      },
+      {
+        "stationId": "nationale",
+        "line": "6"
+      },
+      {
+        "stationId": "les-gobelins",
+        "line": "7"
+      },
+      {
+        "stationId": "tolbiac",
+        "line": "7"
+      }
+    ],
+    "isHub": true
+  },
+  {
+    "id": "place-de-clichy",
+    "name": "Place de Clichy",
+    "lat": 48.8837,
+    "lon": 2.3274,
+    "lines": [
+      "2",
+      "13"
+    ],
+    "connections": [
+      {
+        "stationId": "rome",
+        "line": "2"
+      },
+      {
+        "stationId": "blanche",
+        "line": "2"
+      },
+      {
+        "stationId": "la-fourche",
+        "line": "13"
+      },
+      {
+        "stationId": "liege",
+        "line": "13"
+      }
+    ],
+    "isHub": true
+  },
+  {
+    "id": "place-des-fetes",
+    "name": "Place des Fêtes",
+    "lat": 48.8768,
+    "lon": 2.393,
+    "lines": [
+      "11",
+      "7bis"
+    ],
+    "connections": [
+      {
+        "stationId": "jourdain",
+        "line": "11"
+      },
+      {
+        "stationId": "telegraphe",
+        "line": "11"
+      },
+      {
+        "stationId": "botzaris",
+        "line": "7bis"
+      },
+      {
+        "stationId": "pre-saint-gervais",
+        "line": "7bis"
+      }
+    ],
+    "isHub": true
+  },
+  {
+    "id": "place-monge",
+    "name": "Place Monge",
+    "lat": 48.843,
+    "lon": 2.3519,
+    "lines": [
+      "7"
+    ],
+    "connections": [
+      {
+        "stationId": "jussieu",
+        "line": "7"
+      },
+      {
+        "stationId": "censier-daubenton",
+        "line": "7"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "plaisance",
+    "name": "Plaisance",
+    "lat": 48.8315,
+    "lon": 2.3139,
+    "lines": [
+      "13"
+    ],
+    "connections": [
+      {
+        "stationId": "pernety",
+        "line": "13"
+      },
+      {
+        "stationId": "porte-de-vanves",
+        "line": "13"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "pointe-du-lac",
+    "name": "Pointe du Lac",
+    "lat": 48.7688,
+    "lon": 2.4644,
+    "lines": [
+      "8"
+    ],
+    "connections": [
+      {
+        "stationId": "creteil-prefecture",
+        "line": "8"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "poissonniere",
+    "name": "Poissonnière",
+    "lat": 48.8769,
+    "lon": 2.3492,
+    "lines": [
+      "7"
+    ],
+    "connections": [
+      {
+        "stationId": "gare-de-l-est",
+        "line": "7"
+      },
+      {
+        "stationId": "cadet",
+        "line": "7"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "pont-cardinet",
+    "name": "Pont Cardinet",
+    "lat": 48.8879,
+    "lon": 2.3146,
+    "lines": [
+      "14"
+    ],
+    "connections": [
+      {
+        "stationId": "porte-de-clichy",
+        "line": "14"
+      },
+      {
+        "stationId": "saint-lazare",
+        "line": "14"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "pont-de-levallois-becon",
+    "name": "Pont de Levallois – Bécon",
+    "lat": 48.8975,
+    "lon": 2.2808,
+    "lines": [
+      "3"
+    ],
+    "connections": [
+      {
+        "stationId": "anatole-france",
+        "line": "3"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "pont-de-neuilly",
+    "name": "Pont de Neuilly",
+    "lat": 48.8846,
+    "lon": 2.2588,
+    "lines": [
+      "1"
+    ],
+    "connections": [
+      {
+        "stationId": "esplanade-de-la-defense",
+        "line": "1"
+      },
+      {
+        "stationId": "les-sablons",
+        "line": "1"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "pont-de-sevres",
+    "name": "Pont de Sèvres",
+    "lat": 48.8298,
+    "lon": 2.2305,
+    "lines": [
+      "9"
+    ],
+    "connections": [
+      {
+        "stationId": "billancourt",
+        "line": "9"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "pont-marie",
+    "name": "Pont Marie",
+    "lat": 48.8536,
+    "lon": 2.3574,
+    "lines": [
+      "7"
+    ],
+    "connections": [
+      {
+        "stationId": "chatelet",
+        "line": "7"
+      },
+      {
+        "stationId": "sully-morland",
+        "line": "7"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "pont-neuf",
+    "name": "Pont Neuf",
+    "lat": 48.8587,
+    "lon": 2.3422,
+    "lines": [
+      "7"
+    ],
+    "connections": [
+      {
+        "stationId": "palais-royal-musee-du-louvre",
+        "line": "7"
+      },
+      {
+        "stationId": "chatelet",
+        "line": "7"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "porte-d-auteuil",
+    "name": "Porte d'Auteuil",
+    "lat": 48.8481,
+    "lon": 2.2588,
+    "lines": [
+      "10"
+    ],
+    "connections": [
+      {
+        "stationId": "boulogne-jean-jaures",
+        "line": "10"
+      },
+      {
+        "stationId": "michel-ange-auteuil",
+        "line": "10"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "porte-d-italie",
+    "name": "Porte d'Italie",
+    "lat": 48.8189,
+    "lon": 2.3602,
+    "lines": [
+      "7"
+    ],
+    "connections": [
+      {
+        "stationId": "maison-blanche",
+        "line": "7"
+      },
+      {
+        "stationId": "porte-de-choisy",
+        "line": "7"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "porte-d-ivry",
+    "name": "Porte d'Ivry",
+    "lat": 48.8214,
+    "lon": 2.3702,
+    "lines": [
+      "7"
+    ],
+    "connections": [
+      {
+        "stationId": "porte-de-choisy",
+        "line": "7"
+      },
+      {
+        "stationId": "pierre-et-marie-curie",
+        "line": "7"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "porte-d-orleans",
+    "name": "Porte d'Orléans",
+    "lat": 48.8231,
+    "lon": 2.3255,
+    "lines": [
+      "4"
+    ],
+    "connections": [
+      {
+        "stationId": "alesia",
+        "line": "4"
+      },
+      {
+        "stationId": "mairie-de-montrouge",
+        "line": "4"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "porte-dauphine",
+    "name": "Porte Dauphine",
+    "lat": 48.8716,
+    "lon": 2.2759,
+    "lines": [
+      "2"
+    ],
+    "connections": [
+      {
+        "stationId": "victor-hugo",
+        "line": "2"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "porte-de-bagnolet",
+    "name": "Porte de Bagnolet",
+    "lat": 48.8646,
+    "lon": 2.4092,
+    "lines": [
+      "3"
+    ],
+    "connections": [
+      {
+        "stationId": "gambetta",
+        "line": "3"
+      },
+      {
+        "stationId": "gallieni",
+        "line": "3"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "porte-de-champerret",
+    "name": "Porte de Champerret",
+    "lat": 48.8858,
+    "lon": 2.2927,
+    "lines": [
+      "3"
+    ],
+    "connections": [
+      {
+        "stationId": "louise-michel",
+        "line": "3"
+      },
+      {
+        "stationId": "pereire",
+        "line": "3"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "porte-de-charenton",
+    "name": "Porte de Charenton",
+    "lat": 48.8323,
+    "lon": 2.4001,
+    "lines": [
+      "8"
+    ],
+    "connections": [
+      {
+        "stationId": "porte-doree",
+        "line": "8"
+      },
+      {
+        "stationId": "liberte",
+        "line": "8"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "porte-de-choisy",
+    "name": "Porte de Choisy",
+    "lat": 48.8198,
+    "lon": 2.3647,
+    "lines": [
+      "7"
+    ],
+    "connections": [
+      {
+        "stationId": "porte-d-italie",
+        "line": "7"
+      },
+      {
+        "stationId": "porte-d-ivry",
+        "line": "7"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "porte-de-clichy",
+    "name": "Porte de Clichy",
+    "lat": 48.8944,
+    "lon": 2.3135,
+    "lines": [
+      "13",
+      "14"
+    ],
+    "connections": [
+      {
+        "stationId": "mairie-de-clichy",
+        "line": "13"
+      },
+      {
+        "stationId": "brochant",
+        "line": "13"
+      },
+      {
+        "stationId": "mairie-de-saint-ouen",
+        "line": "14"
+      },
+      {
+        "stationId": "pont-cardinet",
+        "line": "14"
+      }
+    ],
+    "isHub": true
+  },
+  {
+    "id": "porte-de-clignancourt",
+    "name": "Porte de Clignancourt",
+    "lat": 48.8975,
+    "lon": 2.3447,
+    "lines": [
+      "4"
+    ],
+    "connections": [
+      {
+        "stationId": "simplon",
+        "line": "4"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "porte-de-la-chapelle",
+    "name": "Porte de la Chapelle",
+    "lat": 48.8981,
+    "lon": 2.3591,
+    "lines": [
+      "12"
+    ],
+    "connections": [
+      {
+        "stationId": "front-populaire",
+        "line": "12"
+      },
+      {
+        "stationId": "marx-dormoy",
+        "line": "12"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "porte-de-la-villette",
+    "name": "Porte de la Villette",
+    "lat": 48.8975,
+    "lon": 2.3858,
+    "lines": [
+      "7"
+    ],
+    "connections": [
+      {
+        "stationId": "aubervilliers-pantin-quatre-chemins",
+        "line": "7"
+      },
+      {
+        "stationId": "corentin-cariou",
+        "line": "7"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "porte-de-montreuil",
+    "name": "Porte de Montreuil",
+    "lat": 48.8537,
+    "lon": 2.4126,
+    "lines": [
+      "9"
+    ],
+    "connections": [
+      {
+        "stationId": "maraichers",
+        "line": "9"
+      },
+      {
+        "stationId": "robespierre",
+        "line": "9"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "porte-de-pantin",
+    "name": "Porte de Pantin",
+    "lat": 48.8886,
+    "lon": 2.3923,
+    "lines": [
+      "5"
+    ],
+    "connections": [
+      {
+        "stationId": "hoche",
+        "line": "5"
+      },
+      {
+        "stationId": "ourcq",
+        "line": "5"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "porte-de-saint-cloud",
+    "name": "Porte de Saint-Cloud",
+    "lat": 48.8381,
+    "lon": 2.2569,
+    "lines": [
+      "9"
+    ],
+    "connections": [
+      {
+        "stationId": "marcel-sembat",
+        "line": "9"
+      },
+      {
+        "stationId": "exelmans",
+        "line": "9"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "porte-de-saint-ouen",
+    "name": "Porte de Saint-Ouen",
+    "lat": 48.8975,
+    "lon": 2.3286,
+    "lines": [
+      "13"
+    ],
+    "connections": [
+      {
+        "stationId": "garibaldi",
+        "line": "13"
+      },
+      {
+        "stationId": "guy-moquet",
+        "line": "13"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "porte-de-vanves",
+    "name": "Porte de Vanves",
+    "lat": 48.8276,
+    "lon": 2.3062,
+    "lines": [
+      "13"
+    ],
+    "connections": [
+      {
+        "stationId": "plaisance",
+        "line": "13"
+      },
+      {
+        "stationId": "malakoff-plateau-de-vanves",
+        "line": "13"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "porte-de-versailles",
+    "name": "Porte de Versailles",
+    "lat": 48.8323,
+    "lon": 2.2877,
+    "lines": [
+      "12"
+    ],
+    "connections": [
+      {
+        "stationId": "convention",
+        "line": "12"
+      },
+      {
+        "stationId": "corentin-celton",
+        "line": "12"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "porte-de-vincennes",
+    "name": "Porte de Vincennes",
+    "lat": 48.8471,
+    "lon": 2.4106,
+    "lines": [
+      "1"
+    ],
+    "connections": [
+      {
+        "stationId": "nation",
+        "line": "1"
+      },
+      {
+        "stationId": "saint-mande",
+        "line": "1"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "porte-des-lilas",
+    "name": "Porte des Lilas",
+    "lat": 48.8771,
+    "lon": 2.4067,
+    "lines": [
+      "11",
+      "3bis"
+    ],
+    "connections": [
+      {
+        "stationId": "telegraphe",
+        "line": "11"
+      },
+      {
+        "stationId": "mairie-des-lilas",
+        "line": "11"
+      },
+      {
+        "stationId": "saint-fargeau",
+        "line": "3bis"
+      }
+    ],
+    "isHub": true
+  },
+  {
+    "id": "porte-doree",
+    "name": "Porte Dorée",
+    "lat": 48.8351,
+    "lon": 2.4063,
+    "lines": [
+      "8"
+    ],
+    "connections": [
+      {
+        "stationId": "michel-bizot",
+        "line": "8"
+      },
+      {
+        "stationId": "porte-de-charenton",
+        "line": "8"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "porte-maillot",
+    "name": "Porte Maillot",
+    "lat": 48.878,
+    "lon": 2.2823,
+    "lines": [
+      "1"
+    ],
+    "connections": [
+      {
+        "stationId": "les-sablons",
+        "line": "1"
+      },
+      {
+        "stationId": "argentine",
+        "line": "1"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "pre-saint-gervais",
+    "name": "Pré-Saint-Gervais",
+    "lat": 48.8802,
+    "lon": 2.399,
+    "lines": [
+      "7bis"
+    ],
+    "connections": [
+      {
+        "stationId": "place-des-fetes",
+        "line": "7bis"
+      },
+      {
+        "stationId": "danube",
+        "line": "7bis"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "pyramides",
+    "name": "Pyramides",
+    "lat": 48.8669,
+    "lon": 2.3338,
+    "lines": [
+      "7",
+      "14"
+    ],
+    "connections": [
+      {
+        "stationId": "opera",
+        "line": "7"
+      },
+      {
+        "stationId": "palais-royal-musee-du-louvre",
+        "line": "7"
+      },
+      {
+        "stationId": "madeleine",
+        "line": "14"
+      },
+      {
+        "stationId": "chatelet",
+        "line": "14"
+      }
+    ],
+    "isHub": true
+  },
+  {
+    "id": "pyrenees",
+    "name": "Pyrénées",
+    "lat": 48.8739,
+    "lon": 2.3852,
+    "lines": [
+      "11"
+    ],
+    "connections": [
+      {
+        "stationId": "belleville",
+        "line": "11"
+      },
+      {
+        "stationId": "jourdain",
+        "line": "11"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "quai-de-la-gare",
+    "name": "Quai de la Gare",
+    "lat": 48.8372,
+    "lon": 2.3731,
+    "lines": [
+      "6"
+    ],
+    "connections": [
+      {
+        "stationId": "chevaleret",
+        "line": "6"
+      },
+      {
+        "stationId": "bercy",
+        "line": "6"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "quai-de-la-rapee",
+    "name": "Quai de la Rapée",
+    "lat": 48.8466,
+    "lon": 2.3657,
+    "lines": [
+      "5"
+    ],
+    "connections": [
+      {
+        "stationId": "bastille",
+        "line": "5"
+      },
+      {
+        "stationId": "gare-d-austerlitz",
+        "line": "5"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "quatre-septembre",
+    "name": "Quatre-Septembre",
+    "lat": 48.8695,
+    "lon": 2.3366,
+    "lines": [
+      "3"
+    ],
+    "connections": [
+      {
+        "stationId": "opera",
+        "line": "3"
+      },
+      {
+        "stationId": "bourse",
+        "line": "3"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "rambuteau",
+    "name": "Rambuteau",
+    "lat": 48.8612,
+    "lon": 2.3534,
+    "lines": [
+      "11"
+    ],
+    "connections": [
+      {
+        "stationId": "hotel-de-ville",
+        "line": "11"
+      },
+      {
+        "stationId": "arts-et-metiers",
+        "line": "11"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "ranelagh",
+    "name": "Ranelagh",
+    "lat": 48.8555,
+    "lon": 2.2698,
+    "lines": [
+      "9"
+    ],
+    "connections": [
+      {
+        "stationId": "jasmin",
+        "line": "9"
+      },
+      {
+        "stationId": "la-muette",
+        "line": "9"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "raspail",
+    "name": "Raspail",
+    "lat": 48.839,
+    "lon": 2.3306,
+    "lines": [
+      "4",
+      "6"
+    ],
+    "connections": [
+      {
+        "stationId": "vavin",
+        "line": "4"
+      },
+      {
+        "stationId": "denfert-rochereau",
+        "line": "4"
+      },
+      {
+        "stationId": "edgar-quinet",
+        "line": "6"
+      },
+      {
+        "stationId": "denfert-rochereau",
+        "line": "6"
+      }
+    ],
+    "isHub": true
+  },
+  {
+    "id": "reaumur-sebastopol",
+    "name": "Réaumur – Sébastopol",
+    "lat": 48.8662,
+    "lon": 2.3524,
+    "lines": [
+      "3",
+      "4"
+    ],
+    "connections": [
+      {
+        "stationId": "sentier",
+        "line": "3"
+      },
+      {
+        "stationId": "arts-et-metiers",
+        "line": "3"
+      },
+      {
+        "stationId": "strasbourg-saint-denis",
+        "line": "4"
+      },
+      {
+        "stationId": "etienne-marcel",
+        "line": "4"
+      }
+    ],
+    "isHub": true
+  },
+  {
+    "id": "rennes",
+    "name": "Rennes",
+    "lat": 48.8481,
+    "lon": 2.3279,
+    "lines": [
+      "12"
+    ],
+    "connections": [
+      {
+        "stationId": "sevres-babylone",
+        "line": "12"
+      },
+      {
+        "stationId": "notre-dame-des-champs",
+        "line": "12"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "republique",
+    "name": "République",
+    "lat": 48.8675,
+    "lon": 2.3638,
+    "lines": [
+      "3",
+      "5",
+      "8",
+      "9",
+      "11"
+    ],
+    "connections": [
+      {
+        "stationId": "temple",
+        "line": "3"
+      },
+      {
+        "stationId": "parmentier",
+        "line": "3"
+      },
+      {
+        "stationId": "jacques-bonsergent",
+        "line": "5"
+      },
+      {
+        "stationId": "oberkampf",
+        "line": "5"
+      },
+      {
+        "stationId": "strasbourg-saint-denis",
+        "line": "8"
+      },
+      {
+        "stationId": "filles-du-calvaire",
+        "line": "8"
+      },
+      {
+        "stationId": "strasbourg-saint-denis",
+        "line": "9"
+      },
+      {
+        "stationId": "oberkampf",
+        "line": "9"
+      },
+      {
+        "stationId": "arts-et-metiers",
+        "line": "11"
+      },
+      {
+        "stationId": "goncourt",
+        "line": "11"
+      }
+    ],
+    "isHub": true
+  },
+  {
+    "id": "reuilly-diderot",
+    "name": "Reuilly – Diderot",
+    "lat": 48.8473,
+    "lon": 2.3863,
+    "lines": [
+      "1",
+      "8"
+    ],
+    "connections": [
+      {
+        "stationId": "gare-de-lyon",
+        "line": "1"
+      },
+      {
+        "stationId": "nation",
+        "line": "1"
+      },
+      {
+        "stationId": "faidherbe-chaligny",
+        "line": "8"
+      },
+      {
+        "stationId": "montgallet",
+        "line": "8"
+      }
+    ],
+    "isHub": true
+  },
+  {
+    "id": "richard-lenoir",
+    "name": "Richard-Lenoir",
+    "lat": 48.8595,
+    "lon": 2.3722,
+    "lines": [
+      "5"
+    ],
+    "connections": [
+      {
+        "stationId": "oberkampf",
+        "line": "5"
+      },
+      {
+        "stationId": "breguet-sabin",
+        "line": "5"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "richelieu-drouot",
+    "name": "Richelieu – Drouot",
+    "lat": 48.8721,
+    "lon": 2.3396,
+    "lines": [
+      "8",
+      "9"
+    ],
+    "connections": [
+      {
+        "stationId": "opera",
+        "line": "8"
+      },
+      {
+        "stationId": "grands-boulevards",
+        "line": "8"
+      },
+      {
+        "stationId": "chaussee-d-antin-la-fayette",
+        "line": "9"
+      },
+      {
+        "stationId": "grands-boulevards",
+        "line": "9"
+      }
+    ],
+    "isHub": true
+  },
+  {
+    "id": "riquet",
+    "name": "Riquet",
+    "lat": 48.8881,
+    "lon": 2.3742,
+    "lines": [
+      "7"
+    ],
+    "connections": [
+      {
+        "stationId": "crimee",
+        "line": "7"
+      },
+      {
+        "stationId": "stalingrad",
+        "line": "7"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "robespierre",
+    "name": "Robespierre",
+    "lat": 48.8556,
+    "lon": 2.4237,
+    "lines": [
+      "9"
+    ],
+    "connections": [
+      {
+        "stationId": "porte-de-montreuil",
+        "line": "9"
+      },
+      {
+        "stationId": "croix-de-chavaux",
+        "line": "9"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "romainville-carnot",
+    "name": "Romainville – Carnot",
+    "lat": 48.8835,
+    "lon": 2.4405,
+    "lines": [
+      "11"
+    ],
+    "connections": [
+      {
+        "stationId": "serge-gainsbourg",
+        "line": "11"
+      },
+      {
+        "stationId": "montreuil-hopital",
+        "line": "11"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "rome",
+    "name": "Rome",
+    "lat": 48.8825,
+    "lon": 2.3219,
+    "lines": [
+      "2"
+    ],
+    "connections": [
+      {
+        "stationId": "villiers",
+        "line": "2"
+      },
+      {
+        "stationId": "place-de-clichy",
+        "line": "2"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "rosny-bois-perrier",
+    "name": "Rosny-Bois-Perrier",
+    "lat": 48.8825,
+    "lon": 2.482,
+    "lines": [
+      "11"
+    ],
+    "connections": [
+      {
+        "stationId": "coteaux-beauclair",
+        "line": "11"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "rue-de-la-pompe",
+    "name": "Rue de la Pompe",
+    "lat": 48.8639,
+    "lon": 2.2776,
+    "lines": [
+      "9"
+    ],
+    "connections": [
+      {
+        "stationId": "la-muette",
+        "line": "9"
+      },
+      {
+        "stationId": "trocadero",
+        "line": "9"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "rue-des-boulets",
+    "name": "Rue des Boulets",
+    "lat": 48.8522,
+    "lon": 2.3895,
+    "lines": [
+      "9"
+    ],
+    "connections": [
+      {
+        "stationId": "charonne",
+        "line": "9"
+      },
+      {
+        "stationId": "nation",
+        "line": "9"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "rue-du-bac",
+    "name": "Rue du Bac",
+    "lat": 48.8556,
+    "lon": 2.3256,
+    "lines": [
+      "12"
+    ],
+    "connections": [
+      {
+        "stationId": "solferino",
+        "line": "12"
+      },
+      {
+        "stationId": "sevres-babylone",
+        "line": "12"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "rue-saint-maur",
+    "name": "Rue Saint-Maur",
+    "lat": 48.8643,
+    "lon": 2.3795,
+    "lines": [
+      "3"
+    ],
+    "connections": [
+      {
+        "stationId": "parmentier",
+        "line": "3"
+      },
+      {
+        "stationId": "pere-lachaise",
+        "line": "3"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "saint-ambroise",
+    "name": "Saint-Ambroise",
+    "lat": 48.8613,
+    "lon": 2.3746,
+    "lines": [
+      "9"
+    ],
+    "connections": [
+      {
+        "stationId": "oberkampf",
+        "line": "9"
+      },
+      {
+        "stationId": "voltaire",
+        "line": "9"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "saint-augustin",
+    "name": "Saint-Augustin",
+    "lat": 48.8745,
+    "lon": 2.3204,
+    "lines": [
+      "9"
+    ],
+    "connections": [
+      {
+        "stationId": "miromesnil",
+        "line": "9"
+      },
+      {
+        "stationId": "havre-caumartin",
+        "line": "9"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "saint-denis-pleyel",
+    "name": "Saint-Denis – Pleyel",
+    "lat": 48.9189,
+    "lon": 2.3468,
+    "lines": [
+      "14"
+    ],
+    "connections": [
+      {
+        "stationId": "mairie-de-saint-ouen",
+        "line": "14"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "saint-denis-porte-de-paris",
+    "name": "Saint-Denis – Porte de Paris",
+    "lat": 48.9298,
+    "lon": 2.3574,
+    "lines": [
+      "13"
+    ],
+    "connections": [
+      {
+        "stationId": "basilique-de-saint-denis",
+        "line": "13"
+      },
+      {
+        "stationId": "carrefour-pleyel",
+        "line": "13"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "saint-denis-universite",
+    "name": "Saint-Denis – Université",
+    "lat": 48.9458,
+    "lon": 2.3638,
+    "lines": [
+      "13"
+    ],
+    "connections": [
+      {
+        "stationId": "basilique-de-saint-denis",
+        "line": "13"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "saint-fargeau",
+    "name": "Saint-Fargeau",
+    "lat": 48.8721,
+    "lon": 2.4044,
+    "lines": [
+      "3bis"
+    ],
+    "connections": [
+      {
+        "stationId": "pelleport",
+        "line": "3bis"
+      },
+      {
+        "stationId": "porte-des-lilas",
+        "line": "3bis"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "saint-francois-xavier",
+    "name": "Saint-François-Xavier",
+    "lat": 48.8512,
+    "lon": 2.3138,
+    "lines": [
+      "13"
+    ],
+    "connections": [
+      {
+        "stationId": "varenne",
+        "line": "13"
+      },
+      {
+        "stationId": "duroc",
+        "line": "13"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "saint-georges",
+    "name": "Saint-Georges",
+    "lat": 48.8784,
+    "lon": 2.3375,
+    "lines": [
+      "12"
+    ],
+    "connections": [
+      {
+        "stationId": "pigalle",
+        "line": "12"
+      },
+      {
+        "stationId": "notre-dame-de-lorette",
+        "line": "12"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "saint-germain-des-pres",
+    "name": "Saint-Germain-des-Prés",
+    "lat": 48.8539,
+    "lon": 2.3335,
+    "lines": [
+      "4"
+    ],
+    "connections": [
+      {
+        "stationId": "odeon",
+        "line": "4"
+      },
+      {
+        "stationId": "saint-sulpice",
+        "line": "4"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "saint-jacques",
+    "name": "Saint-Jacques",
+    "lat": 48.8329,
+    "lon": 2.3369,
+    "lines": [
+      "6"
+    ],
+    "connections": [
+      {
+        "stationId": "denfert-rochereau",
+        "line": "6"
+      },
+      {
+        "stationId": "glaciere",
+        "line": "6"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "saint-lazare",
+    "name": "Saint-Lazare",
+    "lat": 48.8755,
+    "lon": 2.326,
+    "lines": [
+      "3",
+      "12",
+      "13",
+      "14"
+    ],
+    "connections": [
+      {
+        "stationId": "europe",
+        "line": "3"
+      },
+      {
+        "stationId": "havre-caumartin",
+        "line": "3"
+      },
+      {
+        "stationId": "trinite-d-estienne-d-orves",
+        "line": "12"
+      },
+      {
+        "stationId": "madeleine",
+        "line": "12"
+      },
+      {
+        "stationId": "liege",
+        "line": "13"
+      },
+      {
+        "stationId": "miromesnil",
+        "line": "13"
+      },
+      {
+        "stationId": "pont-cardinet",
+        "line": "14"
+      },
+      {
+        "stationId": "madeleine",
+        "line": "14"
+      }
+    ],
+    "isHub": true
+  },
+  {
+    "id": "saint-mande",
+    "name": "Saint-Mandé",
+    "lat": 48.8463,
+    "lon": 2.4188,
+    "lines": [
+      "1"
+    ],
+    "connections": [
+      {
+        "stationId": "porte-de-vincennes",
+        "line": "1"
+      },
+      {
+        "stationId": "berault",
+        "line": "1"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "saint-marcel",
+    "name": "Saint-Marcel",
+    "lat": 48.8384,
+    "lon": 2.3608,
+    "lines": [
+      "5"
+    ],
+    "connections": [
+      {
+        "stationId": "gare-d-austerlitz",
+        "line": "5"
+      },
+      {
+        "stationId": "campo-formio",
+        "line": "5"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "saint-michel",
+    "name": "Saint-Michel",
+    "lat": 48.8535,
+    "lon": 2.3441,
+    "lines": [
+      "4"
+    ],
+    "connections": [
+      {
+        "stationId": "cite",
+        "line": "4"
+      },
+      {
+        "stationId": "odeon",
+        "line": "4"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "saint-paul",
+    "name": "Saint-Paul",
+    "lat": 48.8552,
+    "lon": 2.3612,
+    "lines": [
+      "1"
+    ],
+    "connections": [
+      {
+        "stationId": "hotel-de-ville",
+        "line": "1"
+      },
+      {
+        "stationId": "bastille",
+        "line": "1"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "saint-philippe-du-roule",
+    "name": "Saint-Philippe du Roule",
+    "lat": 48.8718,
+    "lon": 2.3106,
+    "lines": [
+      "9"
+    ],
+    "connections": [
+      {
+        "stationId": "franklin-d-roosevelt",
+        "line": "9"
+      },
+      {
+        "stationId": "miromesnil",
+        "line": "9"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "saint-placide",
+    "name": "Saint-Placide",
+    "lat": 48.847,
+    "lon": 2.3269,
+    "lines": [
+      "4"
+    ],
+    "connections": [
+      {
+        "stationId": "saint-sulpice",
+        "line": "4"
+      },
+      {
+        "stationId": "montparnasse-bienvenue",
+        "line": "4"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "saint-sebastien-froissart",
+    "name": "Saint-Sébastien – Froissart",
+    "lat": 48.8608,
+    "lon": 2.3673,
+    "lines": [
+      "8"
+    ],
+    "connections": [
+      {
+        "stationId": "filles-du-calvaire",
+        "line": "8"
+      },
+      {
+        "stationId": "chemin-vert",
+        "line": "8"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "saint-sulpice",
+    "name": "Saint-Sulpice",
+    "lat": 48.8511,
+    "lon": 2.331,
+    "lines": [
+      "4"
+    ],
+    "connections": [
+      {
+        "stationId": "saint-germain-des-pres",
+        "line": "4"
+      },
+      {
+        "stationId": "saint-placide",
+        "line": "4"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "segur",
+    "name": "Ségur",
+    "lat": 48.8471,
+    "lon": 2.3071,
+    "lines": [
+      "10"
+    ],
+    "connections": [
+      {
+        "stationId": "la-motte-picquet-grenelle",
+        "line": "10"
+      },
+      {
+        "stationId": "duroc",
+        "line": "10"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "sentier",
+    "name": "Sentier",
+    "lat": 48.8675,
+    "lon": 2.3469,
+    "lines": [
+      "3"
+    ],
+    "connections": [
+      {
+        "stationId": "bourse",
+        "line": "3"
+      },
+      {
+        "stationId": "reaumur-sebastopol",
+        "line": "3"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "serge-gainsbourg",
+    "name": "Serge Gainsbourg",
+    "lat": 48.8814,
+    "lon": 2.4275,
+    "lines": [
+      "11"
+    ],
+    "connections": [
+      {
+        "stationId": "mairie-des-lilas",
+        "line": "11"
+      },
+      {
+        "stationId": "romainville-carnot",
+        "line": "11"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "sevres-babylone",
+    "name": "Sèvres – Babylone",
+    "lat": 48.8514,
+    "lon": 2.3267,
+    "lines": [
+      "10",
+      "12"
+    ],
+    "connections": [
+      {
+        "stationId": "vaneau",
+        "line": "10"
+      },
+      {
+        "stationId": "mabillon",
+        "line": "10"
+      },
+      {
+        "stationId": "rue-du-bac",
+        "line": "12"
+      },
+      {
+        "stationId": "rennes",
+        "line": "12"
+      }
+    ],
+    "isHub": true
+  },
+  {
+    "id": "sevres-lecourbe",
+    "name": "Sèvres – Lecourbe",
+    "lat": 48.8456,
+    "lon": 2.3094,
+    "lines": [
+      "6"
+    ],
+    "connections": [
+      {
+        "stationId": "cambronne",
+        "line": "6"
+      },
+      {
+        "stationId": "pasteur",
+        "line": "6"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "simplon",
+    "name": "Simplon",
+    "lat": 48.8943,
+    "lon": 2.3471,
+    "lines": [
+      "4"
+    ],
+    "connections": [
+      {
+        "stationId": "porte-de-clignancourt",
+        "line": "4"
+      },
+      {
+        "stationId": "marcadet-poissonniers",
+        "line": "4"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "solferino",
+    "name": "Solférino",
+    "lat": 48.8583,
+    "lon": 2.3233,
+    "lines": [
+      "12"
+    ],
+    "connections": [
+      {
+        "stationId": "assemblee-nationale",
+        "line": "12"
+      },
+      {
+        "stationId": "rue-du-bac",
+        "line": "12"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "stalingrad",
+    "name": "Stalingrad",
+    "lat": 48.8842,
+    "lon": 2.3659,
+    "lines": [
+      "2",
+      "5",
+      "7"
+    ],
+    "connections": [
+      {
+        "stationId": "la-chapelle",
+        "line": "2"
+      },
+      {
+        "stationId": "jaures",
+        "line": "2"
+      },
+      {
+        "stationId": "jaures",
+        "line": "5"
+      },
+      {
+        "stationId": "gare-du-nord",
+        "line": "5"
+      },
+      {
+        "stationId": "riquet",
+        "line": "7"
+      },
+      {
+        "stationId": "louis-blanc",
+        "line": "7"
+      }
+    ],
+    "isHub": true
+  },
+  {
+    "id": "strasbourg-saint-denis",
+    "name": "Strasbourg – Saint-Denis",
+    "lat": 48.8696,
+    "lon": 2.3545,
+    "lines": [
+      "4",
+      "8",
+      "9"
+    ],
+    "connections": [
+      {
+        "stationId": "chateau-d-eau",
+        "line": "4"
+      },
+      {
+        "stationId": "reaumur-sebastopol",
+        "line": "4"
+      },
+      {
+        "stationId": "bonne-nouvelle",
+        "line": "8"
+      },
+      {
+        "stationId": "republique",
+        "line": "8"
+      },
+      {
+        "stationId": "bonne-nouvelle",
+        "line": "9"
+      },
+      {
+        "stationId": "republique",
+        "line": "9"
+      }
+    ],
+    "isHub": true
+  },
+  {
+    "id": "sully-morland",
+    "name": "Sully – Morland",
+    "lat": 48.8511,
+    "lon": 2.3624,
+    "lines": [
+      "7"
+    ],
+    "connections": [
+      {
+        "stationId": "pont-marie",
+        "line": "7"
+      },
+      {
+        "stationId": "jussieu",
+        "line": "7"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "telegraphe",
+    "name": "Télégraphe",
+    "lat": 48.8756,
+    "lon": 2.3985,
+    "lines": [
+      "11"
+    ],
+    "connections": [
+      {
+        "stationId": "place-des-fetes",
+        "line": "11"
+      },
+      {
+        "stationId": "porte-des-lilas",
+        "line": "11"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "temple",
+    "name": "Temple",
+    "lat": 48.8666,
+    "lon": 2.3616,
+    "lines": [
+      "3"
+    ],
+    "connections": [
+      {
+        "stationId": "arts-et-metiers",
+        "line": "3"
+      },
+      {
+        "stationId": "republique",
+        "line": "3"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "ternes",
+    "name": "Ternes",
+    "lat": 48.8781,
+    "lon": 2.2987,
+    "lines": [
+      "2"
+    ],
+    "connections": [
+      {
+        "stationId": "charles-de-gaulle-etoile",
+        "line": "2"
+      },
+      {
+        "stationId": "courcelles",
+        "line": "2"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "thiais-orly",
+    "name": "Thiais – Orly",
+    "lat": 48.7478,
+    "lon": 2.3621,
+    "lines": [
+      "14"
+    ],
+    "connections": [
+      {
+        "stationId": "chevilly-larue",
+        "line": "14"
+      },
+      {
+        "stationId": "aeroport-d-orly",
+        "line": "14"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "tolbiac",
+    "name": "Tolbiac",
+    "lat": 48.8261,
+    "lon": 2.3571,
+    "lines": [
+      "7"
+    ],
+    "connections": [
+      {
+        "stationId": "place-d-italie",
+        "line": "7"
+      },
+      {
+        "stationId": "maison-blanche",
+        "line": "7"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "trinite-d-estienne-d-orves",
+    "name": "Trinité – d'Estienne d'Orves",
+    "lat": 48.8761,
+    "lon": 2.3323,
+    "lines": [
+      "12"
+    ],
+    "connections": [
+      {
+        "stationId": "notre-dame-de-lorette",
+        "line": "12"
+      },
+      {
+        "stationId": "saint-lazare",
+        "line": "12"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "trocadero",
+    "name": "Trocadéro",
+    "lat": 48.863,
+    "lon": 2.2872,
+    "lines": [
+      "6",
+      "9"
+    ],
+    "connections": [
+      {
+        "stationId": "boissiere",
+        "line": "6"
+      },
+      {
+        "stationId": "passy",
+        "line": "6"
+      },
+      {
+        "stationId": "rue-de-la-pompe",
+        "line": "9"
+      },
+      {
+        "stationId": "iena",
+        "line": "9"
+      }
+    ],
+    "isHub": true
+  },
+  {
+    "id": "tuileries",
+    "name": "Tuileries",
+    "lat": 48.8639,
+    "lon": 2.3292,
+    "lines": [
+      "1"
+    ],
+    "connections": [
+      {
+        "stationId": "concorde",
+        "line": "1"
+      },
+      {
+        "stationId": "palais-royal-musee-du-louvre",
+        "line": "1"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "vaneau",
+    "name": "Vaneau",
+    "lat": 48.8488,
+    "lon": 2.3211,
+    "lines": [
+      "10"
+    ],
+    "connections": [
+      {
+        "stationId": "duroc",
+        "line": "10"
+      },
+      {
+        "stationId": "sevres-babylone",
+        "line": "10"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "varenne",
+    "name": "Varenne",
+    "lat": 48.8565,
+    "lon": 2.3152,
+    "lines": [
+      "13"
+    ],
+    "connections": [
+      {
+        "stationId": "invalides",
+        "line": "13"
+      },
+      {
+        "stationId": "saint-francois-xavier",
+        "line": "13"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "vaugirard",
+    "name": "Vaugirard",
+    "lat": 48.8395,
+    "lon": 2.3014,
+    "lines": [
+      "12"
+    ],
+    "connections": [
+      {
+        "stationId": "volontaires",
+        "line": "12"
+      },
+      {
+        "stationId": "convention",
+        "line": "12"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "vavin",
+    "name": "Vavin",
+    "lat": 48.8421,
+    "lon": 2.3292,
+    "lines": [
+      "4"
+    ],
+    "connections": [
+      {
+        "stationId": "montparnasse-bienvenue",
+        "line": "4"
+      },
+      {
+        "stationId": "raspail",
+        "line": "4"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "victor-hugo",
+    "name": "Victor Hugo",
+    "lat": 48.8698,
+    "lon": 2.2852,
+    "lines": [
+      "2"
+    ],
+    "connections": [
+      {
+        "stationId": "porte-dauphine",
+        "line": "2"
+      },
+      {
+        "stationId": "charles-de-gaulle-etoile",
+        "line": "2"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "villejuif-gustave-roussy",
+    "name": "Villejuif – Gustave Roussy",
+    "lat": 48.7934,
+    "lon": 2.3492,
+    "lines": [
+      "14"
+    ],
+    "connections": [
+      {
+        "stationId": "hopital-bicetre",
+        "line": "14"
+      },
+      {
+        "stationId": "l-hay-les-roses",
+        "line": "14"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "villejuif-leo-lagrange",
+    "name": "Villejuif – Léo Lagrange",
+    "lat": 48.8029,
+    "lon": 2.3638,
+    "lines": [
+      "7"
+    ],
+    "connections": [
+      {
+        "stationId": "le-kremlin-bicetre",
+        "line": "7"
+      },
+      {
+        "stationId": "villejuif-paul-vaillant-couturier",
+        "line": "7"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "villejuif-louis-aragon",
+    "name": "Villejuif – Louis Aragon",
+    "lat": 48.7872,
+    "lon": 2.3671,
+    "lines": [
+      "7"
+    ],
+    "connections": [
+      {
+        "stationId": "villejuif-paul-vaillant-couturier",
+        "line": "7"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "villejuif-paul-vaillant-couturier",
+    "name": "Villejuif – Paul Vaillant-Couturier",
+    "lat": 48.7964,
+    "lon": 2.3679,
+    "lines": [
+      "7"
+    ],
+    "connections": [
+      {
+        "stationId": "villejuif-leo-lagrange",
+        "line": "7"
+      },
+      {
+        "stationId": "villejuif-louis-aragon",
+        "line": "7"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "villiers",
+    "name": "Villiers",
+    "lat": 48.8813,
+    "lon": 2.3156,
+    "lines": [
+      "2",
+      "3"
+    ],
+    "connections": [
+      {
+        "stationId": "monceau",
+        "line": "2"
+      },
+      {
+        "stationId": "rome",
+        "line": "2"
+      },
+      {
+        "stationId": "malesherbes",
+        "line": "3"
+      },
+      {
+        "stationId": "europe",
+        "line": "3"
+      }
+    ],
+    "isHub": true
+  },
+  {
+    "id": "volontaires",
+    "name": "Volontaires",
+    "lat": 48.8414,
+    "lon": 2.308,
+    "lines": [
+      "12"
+    ],
+    "connections": [
+      {
+        "stationId": "pasteur",
+        "line": "12"
+      },
+      {
+        "stationId": "vaugirard",
+        "line": "12"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "voltaire",
+    "name": "Voltaire",
+    "lat": 48.8579,
+    "lon": 2.3806,
+    "lines": [
+      "9"
+    ],
+    "connections": [
+      {
+        "stationId": "saint-ambroise",
+        "line": "9"
+      },
+      {
+        "stationId": "charonne",
+        "line": "9"
+      }
+    ],
+    "isHub": false
+  },
+  {
+    "id": "wagram",
+    "name": "Wagram",
+    "lat": 48.8838,
+    "lon": 2.3055,
+    "lines": [
+      "3"
+    ],
+    "connections": [
+      {
+        "stationId": "pereire",
+        "line": "3"
+      },
+      {
+        "stationId": "malesherbes",
+        "line": "3"
+      }
+    ],
+    "isHub": false
+  }
+]

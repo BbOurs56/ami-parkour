@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand-primary: #4bc0ad;
+  --brand-deep-blue: #004fa3;
+  --brand-surface: #ffffff;
+  --font-jakarta: "Plus Jakarta Sans", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: #ffffff;
+  color: #0f172a;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Rendu lumineux et coloré des tuiles cartographiques */
+.leaflet-tile-pane {
+  filter: saturate(1.08) contrast(1.02);
+}
+
+/* Personnalisation sobre des popups Leaflet selon la charte #004fa3 / #4bc0ad */
+.leaflet-popup-content-wrapper {
+  border-radius: 12px !important;
+  border: 1px solid rgba(0, 79, 163, 0.15);
+  box-shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.15) !important;
+  padding: 2px !important;
+}
+
+.leaflet-popup-content {
+  margin: 8px 10px !important;
+  font-family: var(--font-jakarta), system-ui, sans-serif !important;
+}
+
+.custom-participant-marker,
+.custom-meeting-marker {
+  background: transparent !important;
+  border: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
