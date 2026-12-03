@@ -344,8 +344,12 @@ export function AMiCheminApp() {
         <header className="shrink-0 bg-[#004fa3] text-white px-5 py-4 border-b-4 border-[#4bc0ad]">
           <div className="flex items-center justify-between gap-3">
             <div className="flex items-center gap-2.5">
-              <div className="w-9 h-9 rounded-lg bg-[#4bc0ad] text-slate-950 flex items-center justify-center font-black text-lg shadow-sm shrink-0">
-                <Compass className="w-5 h-5 stroke-[2.5]" />
+              <div className="w-10 h-10 rounded-lg bg-white p-1 flex items-center justify-center shadow-sm shrink-0">
+                <img
+                  src="/logo.png"
+                  alt="Logo ami-parkour"
+                  className="w-full h-full object-contain"
+                />
               </div>
               <div>
                 <div className="flex items-center gap-2">

@@ -5,6 +5,11 @@ export const metadata: Metadata = {
   title: "ami-parkour — Station de rendez-vous optimale dans le métro parisien",
   description:
     "Trouvez la meilleure station de métro à Paris pour réunir de 2 à 8 personnes en équilibrant ou minimisant les temps de trajet réels sur les lignes 1 à 14.",
+  icons: {
+    icon: "/logo.png",
+    shortcut: "/logo.png",
+    apple: "/logo.png",
+  },
 };
 
 export default function RootLayout({
